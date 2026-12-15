@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Nohlan Busson · BUT GEA</title>
+<meta name="claude:search" content="Portfolio étudiant de BUT GEA sur le thème du voyage, en cinq escales : à propos, parcours, compétences, expérience professionnelle et avenir. Navigation par onglets, ambiance carte d'embarquement, photos, projets et documents.">
+<meta name="description" content="Portfolio interactif de Nohlan Busson, étudiant en BUT GEA (2e année) à l'IUT d'Orléans, alternant comptable chez BPM Agri Centre.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c9a961'%3E%3Cpath d='M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#accueil" data-section="accueil" class="nav-brand">
+      <span class="nav-brand-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
+      <span class="nav-brand-text"><span class="nav-brand-name">Nohlan Busson</span><span class="nav-brand-sub">BUT GEA · 2026-2027</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil" data-section="accueil" class="nav-link" data-gate="A01"><span>Accueil</span></a></li>
+      <li><a href="#qui-suis-je" data-section="qui-suis-je" class="nav-link" data-gate="B12"><span>À propos</span></a></li>
+      <li><a href="#parcours" data-section="parcours" class="nav-link" data-gate="C03"><span>Parcours</span></a></li>
+      <li><a href="#competences" data-section="competences" class="nav-link" data-gate="D07"><span>Compétences</span></a></li>
+      <li><a href="#professionnel" data-section="professionnel" class="nav-link" data-gate="E15"><span>Pro</span></a></li>
+      <li><a href="#conclusion" data-section="conclusion" class="nav-link" data-gate="F22"><span>Avenir</span></a></li>
+    </ul>
+    <div class="nav-status"><span class="status-dot"></span><span data-time>10:24</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="spa-container">
+
+<!-- ============================================
+     PAGE ACCUEIL
+     ============================================ -->
+<div class="spa-page active" data-page="accueil">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="stars" data-count="80"></div>
+  <div class="hero-clouds">
+    <div class="hero-cloud" style="top: 20%; left: 5%; animation-delay: -5s;"></div>
+    <div class="hero-cloud" style="top: 60%; right: 8%; animation-delay: -12s;"></div>
+    <div class="hero-cloud" style="bottom: 15%; left: 25%; animation-delay: -18s;"></div>
+  </div>
+  <div class="container hero-container">
+    <div class="hero-text fade-in visible">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Vol PORT-2026 · Embarquement immédiat</div>
+      <h1 class="hero-title">Bienvenue<br>à <span class="accent">bord.</span></h1>
+      <p class="hero-intro">
+        Salut, moi c'est <strong>Nohlan</strong>. Embarquez avec moi dans ce voyage à travers mon parcours personnel, académique et professionnel. Comme tout bon voyageur, j'aime explorer, faire des rencontres, sortir de ma zone de confort, et raconter ce qui m'a marqué en chemin. Ce portfolio, c'est mon carnet de bord : cinq escales pour découvrir qui je suis, d'où je viens, ce que je construis aujourd'hui et où je veux aller.
+      </p>
+      <div class="hero-actions">
+        <a href="#qui-suis-je" data-section="qui-suis-je" class="btn btn-primary">
+          Décoller maintenant
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#competences" data-section="competences" class="btn btn-ghost">
+          Voir mes projets
+        </a>
+      </div>
+      <div class="hero-meta">
+        <span>Pilote · Nohlan Busson</span>
+        <span>Vol · PORT-2026</span>
+        <span>Escales · 5</span>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-in visible">
+      <div class="boarding-pass">
+        <div class="boarding-pass-header">
+          <div class="boarding-pass-airline">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+            Boarding Pass
+          </div>
+          <span class="boarding-pass-class">Alternance · 2026</span>
+        </div>
+        <div class="boarding-pass-body">
+          <div class="boarding-pass-photo" style="background-image: url('assets/images/photo1_enfance.jpg');"></div>
+          <div class="boarding-pass-route">
+            <div class="boarding-pass-airport">
+              <div class="airport-code">BUT 2</div>
+              <div class="airport-name">Année en cours</div>
+            </div>
+            <div class="boarding-pass-arrow">
+              <svg width="32" height="20" viewBox="0 0 32 20" fill="currentColor"><path d="M0 10 L24 10 M18 4 L26 10 L18 16" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </div>
+            <div class="boarding-pass-airport">
+              <div class="airport-code">4L 27</div>
+              <div class="airport-name">Départ en février</div>
+            </div>
+          </div>
+          <div class="boarding-pass-info">
+            <div class="info-label">Passager</div>
+            <div class="info-value">N. Busson</div>
+          </div>
+          <div class="boarding-pass-info">
+            <div class="info-label">Porte</div>
+            <div class="info-value">A01</div>
+          </div>
+          <div class="boarding-pass-info">
+            <div class="info-label">Date</div>
+            <div class="info-value">2026 — 2027</div>
+          </div>
+          <div class="boarding-pass-info">
+            <div class="info-label">Siège</div>
+            <div class="info-value">2A</div>
+          </div>
+        </div>
+        <div class="boarding-pass-footer">
+          <span>Vol PORT-2026</span>
+          <span class="boarding-pass-barcode">||| | || ||| | ||</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 ESCALES -->
+<section class="escales-section">
+  <div class="container">
+    <div class="section-header text-center fade-in" style="text-align: center;">
+      <div class="eyebrow" style="justify-content: center;"><span class="eyebrow-line"></span>Votre itinéraire</div>
+      <h2 class="section-title">Cinq escales, un voyage</h2>
+      <p class="section-lead" style="margin: 0 auto;">Chaque onglet vous emmène sur une étape différente de mon parcours. Cliquez pour explorer.</p>
+    </div>
+
+    <div class="escales-tabs fade-in">
+      <button class="escale-tab active" data-target="esc1"><span class="escale-tab-num">01</span><span class="escale-tab-name">À propos</span></button>
+      <button class="escale-tab" data-target="esc2"><span class="escale-tab-num">02</span><span class="escale-tab-name">Parcours</span></button>
+      <button class="escale-tab" data-target="esc3"><span class="escale-tab-num">03</span><span class="escale-tab-name">Compétences</span></button>
+      <button class="escale-tab" data-target="esc4"><span class="escale-tab-num">04</span><span class="escale-tab-name">Pro</span></button>
+      <button class="escale-tab" data-target="esc5"><span class="escale-tab-num">05</span><span class="escale-tab-name">Avenir</span></button>
+    </div>
+
+    <div class="escale-content active" data-content="esc1">
+      <div class="escale-content-grid">
+        <div class="escale-content-img"><img src="assets/images/photo2_grece.jpg" alt="Nohlan en voyage en Grèce"></div>
+        <div class="escale-content-text">
+          <h3>Qui suis-je vraiment ?</h3>
+          <p>Tennis, musique, voyages, soirées entre amis : bien plus qu'une fiche de présentation. L'escale où vous découvrez la personne derrière l'étudiant, ce qui me passionne et ce qui me fait avancer.</p>
+          <a class="escale-content-link" data-section="qui-suis-je">Explorer cette escale →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="escale-content" data-content="esc2">
+      <div class="escale-content-grid">
+        <div class="escale-content-img"><img src="assets/images/photo6_iut.jpg" alt="IUT d'Orléans"></div>
+        <div class="escale-content-text">
+          <h3>D'Artenay à l'IUT</h3>
+          <p>Du collège Jean Moulin à Artenay jusqu'à ma deuxième année de BUT GEA en alternance, en passant par le lycée Pothier : le chemin qui m'a mené ici, et pourquoi le BUT GEA m'a paru la bonne destination.</p>
+          <a class="escale-content-link" data-section="parcours">Explorer cette escale →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="escale-content" data-content="esc3">
+      <div class="escale-content-grid">
+        <div class="escale-content-img"><img src="assets/images/photo8_geyaweek.jpg" alt="GEYA Week à l'IUT"></div>
+        <div class="escale-content-text">
+          <h3>Les projets qui m'ont fait grandir</h3>
+          <p>Dossier AFCB, Régate, GEYA Week et 4L Trophy : quatre projets menés en équipe depuis mon entrée en BUT GEA. Le dernier est en pleine préparation, avec un départ prévu en février 2027.</p>
+          <a class="escale-content-link" data-section="competences">Explorer cette escale →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="escale-content" data-content="esc4">
+      <div class="escale-content-grid">
+        <div class="escale-content-img"><img src="assets/images/photo7_servier.jpg" alt="Nohlan en tenue de salle blanche chez Servier"></div>
+        <div class="escale-content-text">
+          <h3>Du stage à l'alternance</h3>
+          <p>Aujourd'hui apprenti comptable chez BPM Agri Centre, j'ai d'abord passé un mois au Service Achat de Servier Industries. Deux immersions, deux métiers de la gestion, et mon CV à jour.</p>
+          <a class="escale-content-link" data-section="professionnel">Explorer cette escale →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="escale-content" data-content="esc5">
+      <div class="escale-content-grid">
+        <div class="escale-content-img"><img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson"></div>
+        <div class="escale-content-text">
+          <h3>Et la suite ?</h3>
+          <p>Le bilan à mi-parcours : ce que j'emporte de ma première année, mes objectifs pour ce BUT 2 en alternance et le départ du 4L Trophy, en février 2027.</p>
+          <a class="escale-content-link" data-section="conclusion">Explorer cette escale →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- ============================================
+     PAGE QUI-SUIS-JE
+     ============================================ -->
+<div class="spa-page" data-page="qui-suis-je">
+
+<header class="page-header">
+  <div class="stars" data-count="60"></div>
+  <div class="container">
+    <div class="page-header-content fade-in visible">
+      <div class="escale-number">Escale 01 · À propos</div>
+      <h1 class="page-title">
+        <span class="normal">Première escale</span>
+        Qui suis-je ?
+      </h1>
+      <p class="page-subtitle">Bienvenue dans la première étape de ce voyage. L'occasion de me présenter, de partager mes passions et de vous laisser entrer dans mon univers.</p>
+      <div class="page-header-meta">
+        <span>Porte B12</span>
+        <span>Durée · 10 min</span>
+        <span>Ambiance · Détente</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- À PROPOS -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <div class="eyebrow"><span class="eyebrow-line"></span>Présentation</div>
+        <h2>Un voyageur, avant tout.</h2>
+        <p>
+          J'ai choisi le thème du voyage pour ce portfolio parce qu'il me ressemble. J'aime explorer le monde, rencontrer des gens d'horizons différents, apprendre de chaque endroit et de chaque échange. Pour moi, chaque étape compte et nous façonne.
+        </p>
+        <div class="quote">
+          « La vie est un voyage. Chaque escale nous construit, chaque rencontre nous transforme. »
+        </div>
+        <p>
+          En dehors des cours, je suis quelqu'un de dynamique et plutôt extraverti. Le tennis fait partie de mon quotidien depuis des années. Il m'a appris la persévérance et le dépassement de soi. À côté de ça, j'aime sortir avec mes amis, écouter de la musique en boucle et profiter des moments simples.
+        </p>
+      </div>
+      <div class="about-image fade-in delay-1">
+        <div class="about-image-frame">
+          <img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson">
+        </div>
+        <div class="about-image-tag">Nohlan Busson</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOYAGEUR AVANT TOUT -->
+<section class="voyageur-section section">
+  <div class="container">
+    <div class="voyageur-grid">
+      <div class="voyageur-image fade-in">
+        <img src="assets/images/photo2_grece.jpg" alt="Nohlan en randonnée en Grèce">
+        <div class="about-image-tag">Grèce · 2024</div>
+      </div>
+      <div class="voyageur-text fade-in delay-1">
+        <div class="eyebrow"><span class="eyebrow-line"></span>Mes voyages</div>
+        <h2>Belgique, Grèce, Croatie, Italie, Espagne…</h2>
+        <p>
+          J'ai déjà eu la chance de découvrir plusieurs pays d'Europe. Chacun m'a apporté quelque chose : la richesse historique de la Grèce, l'ambiance vibrante de l'Italie, les paysages incroyables de la Croatie, et la chaleur humaine de l'Espagne.
+        </p>
+        <p>
+          Mon rêve à plus long terme : <strong>les Sept Merveilles du Monde</strong>. Pas pour cocher une case, mais parce que je suis convaincu que voir ces lieux de ses propres yeux change quelque chose en nous. Le voyage est ma manière à moi d'élargir ma vision du monde.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENTRES D'INTÉRÊT -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Ce qui me fait vibrer</div>
+      <h2 class="section-title">Mes passions</h2>
+      <p class="section-lead">Ce qui m'anime au quotidien et qui rend la vie plus intense.</p>
+    </div>
+
+    <div class="interests-grid">
+      <div class="interest-card fade-in">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14 7 17 4"/><path d="M10 17 7 20"/><path d="M7 7l10 10"/></svg>
+        </div>
+        <div class="interest-name">Tennis</div>
+        <p>Plusieurs années au club de Saran, et j'ai longtemps entraîné les petits le samedi matin : un vrai bonheur de transmettre.</p>
+      </div>
+
+      <div class="interest-card fade-in delay-1">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <div class="interest-name">Musique</div>
+        <p>Guitare acoustique puis électrique. J'aime toucher à tout : piano, batterie, n'importe quel instrument qui me passe entre les mains.</p>
+      </div>
+
+      <div class="interest-card fade-in delay-2">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="interest-name">Voyage</div>
+        <p>Découvrir d'autres cultures, d'autres paysages. Et bientôt une autre route : celle du Maroc, avec le 4L Trophy.</p>
+      </div>
+
+      <div class="interest-card fade-in delay-3">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <div class="interest-name">Sport</div>
+        <p>Basket, foot, paddle, squash, handball… Tout ce qui bouge, j'aime y jouer. Le sport rythme mes semaines.</p>
+      </div>
+
+      <div class="interest-card fade-in delay-4">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="interest-name">Vie sociale</div>
+        <p>Concerts, soirées entre amis, sorties : j'ai besoin de partager des moments forts avec les gens qui comptent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section class="values-section" style="background: var(--cream-deep);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mes valeurs</div>
+      <h2 class="section-title">Cinq repères pour mon voyage</h2>
+      <p class="section-lead">Ce qui guide mes choix, mes relations et ma façon d'aborder la vie.</p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-item fade-in">
+        <div class="value-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="value-title">Amitié</h3>
+        <p class="value-text">Mes amis, ma famille : ce sont eux qui rendent tout le reste possible.</p>
+      </div>
+
+      <div class="value-item fade-in delay-1">
+        <div class="value-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h3 class="value-title">Persévérance</h3>
+        <p class="value-text">Apprise sur les terrains de tennis. On ne lâche pas, même quand c'est dur.</p>
+      </div>
+
+      <div class="value-item fade-in delay-2">
+        <div class="value-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M2 12h20"/></svg>
+        </div>
+        <h3 class="value-title">Ouverture</h3>
+        <p class="value-text">Aller voir ailleurs, rencontrer d'autres cultures, sortir de sa bulle.</p>
+      </div>
+
+      <div class="value-item fade-in delay-3">
+        <div class="value-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3 class="value-title">Joie de vivre</h3>
+        <p class="value-text">Profiter, célébrer, rire. La vie est trop courte pour la prendre tout le temps au sérieux.</p>
+      </div>
+
+      <div class="value-item fade-in delay-4">
+        <div class="value-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88"/></svg>
+        </div>
+        <h3 class="value-title">Curiosité</h3>
+        <p class="value-text">Apprendre, comprendre, essayer. Ne jamais arrêter de poser des questions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MBTI + AUTRES TESTS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mon profil</div>
+      <h2 class="section-title">Ma personnalité</h2>
+      <p class="section-lead">Deux tests m'ont aidé à mieux comprendre comment je fonctionne, ce qui me motive et comment je travaille avec les autres.</p>
+    </div>
+
+    <!-- MBTI HERO CARD -->
+    <div class="mbti-hero fade-in">
+      <div class="mbti-hero-bg"></div>
+      <div class="mbti-hero-grid">
+        <div>
+          <div class="mbti-eyebrow">Votre type de personnalité est</div>
+          <h2 class="mbti-name">Commandant<span class="mbti-dot">.</span></h2>
+          <div class="mbti-code">ENTJ-A</div>
+          <p class="mbti-intro">
+            « Un leader né doté d'une volonté inégalée de concrétiser ses visions. »
+          </p>
+          <div class="mbti-tags">
+            <span class="mbti-tag">Stratégique</span>
+            <span class="mbti-tag">Décisif</span>
+            <span class="mbti-tag">Ambitieux</span>
+            <span class="mbti-tag">Charismatique</span>
+          </div>
+        </div>
+        <div>
+          <img src="assets/images/photo4_mbti_commandant.jpg" alt="Résultat MBTI Commandant ENTJ-A" class="mbti-screenshot">
+        </div>
+      </div>
+    </div>
+
+    <!-- Détails du profil -->
+    <div class="mbti-detail-grid">
+      <div class="mbti-detail-card fade-in">
+        <div class="mbti-detail-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Esprit stratégique</h3>
+        <p>Avoir une vue d'ensemble, fixer des objectifs et construire un plan pour les atteindre. Je préfère voir le tableau entier avant de m'occuper des détails.</p>
+      </div>
+
+      <div class="mbti-detail-card fade-in delay-1">
+        <div class="mbti-detail-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3>Charisme & relationnel</h3>
+        <p>De l'aisance dans le contact et de la confiance. C'est aussi ce qui m'a permis de décrocher mon stage chez Servier : le réseau et la posture comptent.</p>
+      </div>
+
+      <div class="mbti-detail-card fade-in delay-2">
+        <div class="mbti-detail-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>Organisation</h3>
+        <p>Mettre de l'ordre et transformer des idées en résultats concrets. Dans les projets de groupe, c'est le rôle que je préfère : clarifier, structurer. Un atout aussi pour la trésorerie du 4L.</p>
+      </div>
+
+      <div class="mbti-detail-card fade-in delay-3">
+        <div class="mbti-detail-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <h3>Ambition</h3>
+        <p>Je me fixe des objectifs élevés et j'aime me dépasser. C'est ce qui me pousse à toujours chercher à faire mieux.</p>
+      </div>
+    </div>
+
+    <!-- Test Schwartz / autres -->
+    <div class="section-header fade-in" style="margin-top: 3rem;">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Autres tests</div>
+      <h2 class="section-title" style="font-size: 1.8rem;">Mes valeurs selon Schwartz</h2>
+      <p class="section-lead">En complément du test 16 Personalities, le test des valeurs de Schwartz montre ce qui me motive vraiment.</p>
+    </div>
+
+    <div class="personality-tests-grid single">
+      <div class="personality-test-card fade-in">
+        <div class="personality-test-image">
+          <img src="assets/images/photo5_schwartz.jpg" alt="Roue des valeurs de Schwartz">
+        </div>
+        <div class="personality-test-body">
+          <div class="personality-test-label">Test des valeurs · Schwartz</div>
+          <h3 class="personality-test-title">Ouverture & croissance personnelle</h3>
+          <p class="personality-test-desc">Mes résultats penchent vers l'ouverture au changement et la croissance personnelle : autodétermination, stimulation, hédonisme, réalisation. Ça reflète bien mon goût pour le voyage et la nouveauté.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="personality-conclusion fade-in">
+      Je me reconnais vraiment dans ces résultats. Ils m'ont surtout aidé à mettre des mots sur ce que je faisais déjà naturellement.
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
+  <div class="stars" data-count="40"></div>
+  <div class="container" style="position: relative; z-index: 1;">
+    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Embarquement pour le BUT GEA</h2>
+    <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
+      Maintenant que vous savez qui je suis, partons découvrir le chemin qui m'a mené à l'IUT d'Orléans, puis en alternance.
+    </p>
+    <a href="#parcours" data-section="parcours" class="btn btn-primary">
+      Continuer le vol
+      <span class="btn-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+</div>
+
+
+<!-- ============================================
+     PAGE PARCOURS
+     ============================================ -->
+<div class="spa-page" data-page="parcours">
+
+<header class="page-header">
+  <div class="stars" data-count="60"></div>
+  <div class="container">
+    <div class="page-header-content fade-in visible">
+      <div class="escale-number">Escale 02 · Parcours</div>
+      <h1 class="page-title">
+        <span class="normal">Deuxième escale</span>
+        Destination BUT GEA
+      </h1>
+      <p class="page-subtitle">D'Artenay à l'IUT d'Orléans, en passant par le lycée Pothier, jusqu'à ma deuxième année en alternance. Une trajectoire construite étape par étape.</p>
+      <div class="page-header-meta">
+        <span>Porte C03</span>
+        <span>Durée · 8 min</span>
+        <span>Direction · BUT 2 en alternance</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO PARCOURS -->
+<section class="section">
+  <div class="container">
+    <div class="parcours-grid">
+      <div class="fade-in">
+        <div class="eyebrow"><span class="eyebrow-line"></span>Pourquoi le BUT GEA ?</div>
+        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--navy-deep); margin-bottom: 1.5rem; line-height: 1.15;">Une orientation choisie, pas subie.</h2>
+        <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem;">
+          Après un bac général avec spécialités <strong>maths et SES</strong> au lycée Pothier d'Orléans, j'ai voulu une formation qui me donne des outils concrets : gestion, comptabilité, management, communication. Le BUT GEA répond exactement à ça : pluridisciplinaire, professionnalisant, avec une vraie dimension pratique grâce aux SAÉ, au stage puis à l'alternance.
+        </p>
+        <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem;">
+          L'IUT d'Orléans, c'était aussi un choix de proximité : étudier près de chez moi, dans un environnement universitaire reconnu. Et l'ambiance y est excellente, avec une promo vraiment soudée.
+        </p>
+        <p style="color: var(--text-muted); line-height: 1.8;">
+          Depuis la rentrée 2026, je suis en <strong>deuxième année, en alternance</strong> : apprenti comptable chez <strong>BPM Agri Centre</strong>, je mets en pratique chaque semaine ce que j'apprends en cours. Parcours suivi en BUT 2 : <span class="todo">à compléter</span>.
+        </p>
+      </div>
+      <div class="parcours-image fade-in delay-1">
+        <img src="assets/images/photo6_iut.jpg" alt="IUT d'Orléans">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE PARCOURS -->
+<section class="section" style="background: var(--cream-deep);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mon chemin</div>
+      <h2 class="section-title">Étape par étape</h2>
+      <p class="section-lead">Du collège à aujourd'hui, les grandes étapes de mon parcours.</p>
+    </div>
+
+    <div class="timeline fade-in">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">2017 — 2022</div>
+          <h3 class="timeline-title">Collège Jean Moulin · Artenay</h3>
+          <p class="timeline-desc">Les années de collège, celles des bases. C'est aussi à cette période que je commence le tennis en compétition.</p>
+          <div class="timeline-tags">
+            <span class="tag">Collège</span>
+            <span class="tag">Artenay</span>
+            <span class="tag">Tennis débute</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">2022 — 2025</div>
+          <h3 class="timeline-title">Lycée Pothier · Orléans</h3>
+          <p class="timeline-desc">Parcours général avec spécialités <strong>maths, SES</strong> et HGGSP en supplémentaire. C'est là que mon orientation commence à se préciser : l'analyse, l'économie, les sciences sociales.</p>
+          <div class="timeline-tags">
+            <span class="tag">Bac général</span>
+            <span class="tag">Maths · SES</span>
+            <span class="tag">HGGSP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">Juin 2025</div>
+          <h3 class="timeline-title">Obtention du Baccalauréat</h3>
+          <p class="timeline-desc">Le bac en poche, direction la suite. Je suis convaincu que le BUT GEA est le bon choix pour moi : concret, pluridisciplinaire, tourné vers l'entreprise.</p>
+          <div class="timeline-tags">
+            <span class="tag">Bac</span>
+            <span class="tag">Choix d'orientation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">2025 — 2026</div>
+          <h3 class="timeline-title">BUT GEA · IUT d'Orléans (BUT 1)</h3>
+          <p class="timeline-desc">Première année : je découvre la gestion, la comptabilité, le droit et le management. Je m'investis aussi dans plusieurs projets collectifs, dont le lancement du 4L Trophy.</p>
+          <div class="timeline-tags">
+            <span class="tag">BUT 1</span>
+            <span class="tag">Université d'Orléans</span>
+            <span class="tag">SAÉ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">Janvier — février 2026</div>
+          <h3 class="timeline-title">Stage chez Servier Industries</h3>
+          <p class="timeline-desc">Premier vrai stage : quatre semaines au <strong>Service Achat</strong> de Servier Industries, à Gidy. La découverte d'un métier que je ne connaissais pas.</p>
+          <div class="timeline-tags">
+            <span class="tag">Service Achat</span>
+            <span class="tag">Servier</span>
+            <span class="tag">Industrie pharmaceutique</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">Juillet 2026</div>
+          <h3 class="timeline-title">Premiers pas chez BPM Agri Centre</h3>
+          <p class="timeline-desc">Deux semaines dans l'entreprise dès juillet, avant le véritable démarrage de l'alternance à la rentrée.</p>
+          <div class="timeline-tags">
+            <span class="tag">BPM Agri Centre</span>
+            <span class="tag">Mer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-current">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">2026 — 2027 · En cours</div>
+          <h3 class="timeline-title">BUT 2 en alternance</h3>
+          <p class="timeline-desc">Deuxième année de BUT GEA, en alternance comme <strong>apprenti comptable chez BPM Agri Centre</strong>. Rythme de l'alternance : <span class="todo">à compléter</span></p>
+          <div class="timeline-tags">
+            <span class="tag">BUT 2</span>
+            <span class="tag">Alternance</span>
+            <span class="tag">Comptabilité</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-next">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">17 — 28 février 2027 · En préparation</div>
+          <h3 class="timeline-title">Départ du 4L Trophy</h3>
+          <p class="timeline-desc">De Biarritz à Marrakech avec l'association 4L sans freins, dont je suis le trésorier. Le projet est en cours de lancement.</p>
+          <div class="timeline-tags">
+            <span class="tag">Raid solidaire</span>
+            <span class="tag">Trésorier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
+  <div class="stars" data-count="40"></div>
+  <div class="container" style="position: relative; z-index: 1;">
+    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Direction mes projets</h2>
+    <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
+      Les projets qui m'ont fait grandir depuis mon entrée en BUT GEA, dont un raid solidaire en préparation.
+    </p>
+    <a href="#competences" data-section="competences" class="btn btn-primary">
+      Voir mes projets
+      <span class="btn-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+</div>
+
+
+<!-- ============================================
+     PAGE COMPÉTENCES
+     ============================================ -->
+<div class="spa-page" data-page="competences">
+
+<header class="page-header">
+  <div class="stars" data-count="60"></div>
+  <div class="container">
+    <div class="page-header-content fade-in visible">
+      <div class="escale-number">Escale 03 · Compétences</div>
+      <h1 class="page-title">
+        <span class="normal">Troisième escale</span>
+        Mes projets phares
+      </h1>
+      <p class="page-subtitle">Quatre projets menés depuis mon entrée en BUT GEA : un dossier de management, la Régate, la GEYA Week et le 4L Trophy, actuellement en préparation. Chacun m'a appris quelque chose de différent.</p>
+      <div class="page-header-meta">
+        <span>Porte D07</span>
+        <span>Durée · 15 min</span>
+        <span>4 projets</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO COMPÉTENCES -->
+<section class="section">
+  <div class="container">
+    <div class="competences-intro-grid">
+      <div class="fade-in">
+        <div class="eyebrow"><span class="eyebrow-line"></span>Le concret avant tout</div>
+        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--navy-deep); margin-bottom: 1.5rem; line-height: 1.15;">Apprendre en faisant.</h2>
+        <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem;">
+          Le BUT GEA repose beaucoup sur les <strong>SAÉ</strong> (situations d'apprentissage et d'évaluation) : des projets concrets, en équipe, avec de vrais livrables. C'est ce qui rend cette formation aussi vivante.
+        </p>
+        <p style="color: var(--text-muted); line-height: 1.8;">
+          Voici les <strong>quatre projets</strong> qui m'ont le plus marqué, chacun avec ses enjeux et ses apprentissages.
+        </p>
+      </div>
+      <nav class="project-index fade-in delay-1" aria-label="Les quatre projets">
+        <a href="#p-afcb" data-scroll><span>01</span><strong>Dossier AFCB</strong><em>Analyse stratégique</em></a>
+        <a href="#p-regate" data-scroll><span>02</span><strong>La Régate</strong><em>Projet collectif</em></a>
+        <a href="#p-geya" data-scroll><span>03</span><strong>GEYA Week</strong><em>Semaine projet</em></a>
+        <a href="#p-4l" data-scroll class="is-live"><span>04</span><strong>4L sans freins</strong><em>En préparation · février 2027</em></a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- PROJET 1 — DOSSIER AFCB -->
+<section class="section" id="p-afcb" style="padding-top: 0;">
+  <div class="container">
+    <div class="project-card fade-in">
+      <div class="project-visual">
+        <div class="project-visual-top">
+          <span class="project-tag">Projet 01 · SAÉ 1.01 Management</span>
+          <h3>Dossier AFCB</h3>
+          <div class="project-meta">Situer une organisation dans son environnement</div>
+        </div>
+        <div class="project-illustration">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <div class="project-section">
+          <div class="project-section-label">Description</div>
+          <p>
+            Premier gros dossier du BUT GEA, en équipe avec <strong>Erine Daudin</strong> et <strong>Hugo Lenoir-Piters</strong>. On a analysé l'<strong>Association Française des Compostables Biosourcés (AFCB)</strong>, une association loi 1901 engagée dans la transition énergétique. L'objectif : produire une monographie qui combine présentation factuelle, analyse PESTEL, revue théorique et SWOT, autour d'une vraie problématique de gestion.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Notre démarche</div>
+          <div class="project-method-grid">
+            <div class="project-method-item">
+              <div class="project-method-num">01</div>
+              <div class="project-method-content">
+                <h4>Présentation & environnement</h4>
+                <p>Origines de l'AFCB, statut juridique, gouvernance, ressources, et cartographie de l'environnement (économique, juridique, technologique).</p>
+              </div>
+            </div>
+            <div class="project-method-item">
+              <div class="project-method-num">02</div>
+              <div class="project-method-content">
+                <h4>Revue théorique</h4>
+                <p>Mobilisation de Mintzberg (configurations organisationnelles), Vaclav Smil (transition énergétique) et Jean-Daniel Reynaud (régulation des filières).</p>
+              </div>
+            </div>
+            <div class="project-method-item">
+              <div class="project-method-num">03</div>
+              <div class="project-method-content">
+                <h4>Analyse SWOT</h4>
+                <p>Forces, faiblesses, opportunités (loi AGEC, Green Deal), menaces (concurrence fossile, greenwashing).</p>
+              </div>
+            </div>
+            <div class="project-method-item">
+              <div class="project-method-num">04</div>
+              <div class="project-method-content">
+                <h4>Perspectives</h4>
+                <p>Axes de vigilance, pistes d'amélioration et enjeux futurs pour la filière des compostables biosourcés en France.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Ce que j'en retiens</div>
+          <p>
+            Ce dossier m'a appris à <strong>structurer une analyse stratégique</strong> sur un sujet réel. Le plus dur : passer d'une simple description à une vraie analyse, en confrontant les pratiques de l'AFCB aux apports théoriques. Coordonner un travail de groupe de 36 pages m'a aussi appris la rigueur collective.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Document</div>
+          <a href="assets/documents/Dossier_AFCB_BUT_GEA.pdf" target="_blank" rel="noopener" class="doc-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Lire le dossier (PDF · 36 pages)
+          </a>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Compétences acquises</div>
+          <div class="project-skills-list">
+            <span class="skill-tag">Analyse stratégique</span>
+            <span class="skill-tag">SWOT & PESTEL</span>
+            <span class="skill-tag">Recherche documentaire</span>
+            <span class="skill-tag">Travail collaboratif</span>
+            <span class="skill-tag">Rédaction académique</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJET 2 — RÉGATE -->
+<section class="section" id="p-regate" style="padding-top: 0;">
+  <div class="container">
+    <div class="project-card fade-in">
+      <div class="project-visual">
+        <div class="project-visual-top">
+          <span class="project-tag">Projet 02 · SAÉ Régate</span>
+          <h3>La Régate</h3>
+          <div class="project-meta">Projet de gestion événementielle</div>
+        </div>
+        <div class="project-illustration">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 21c.5-1 1.5-2 4-2s4 2 8 2 4-2 8-2"/><path d="M2 17c.5-1 1.5-2 4-2s4 2 8 2 4-2 8-2"/><path d="M12 3 4 17h16L12 3z"/></svg>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <div class="project-section">
+          <div class="project-section-label">Description</div>
+          <p>
+            La Régate des IUT réunit des équipes d'IUT de toute la France pour une course de voile, du 10 au 12 avril 2026. Préparer la participation de notre IUT est l'un des grands projets collectifs du BUT GEA, mené comme un vrai projet professionnel : planning, budget, communication, logistique et appel aux dons.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Mon rôle</div>
+          <p><span class="todo">À compléter : ton pôle et tes missions sur le projet</span></p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Ce que j'en retiens</div>
+          <p>
+            La Régate m'a appris à <strong>trouver ma place dans un projet collectif de grande ampleur</strong> : pas une équipe de trois, mais une organisation en plusieurs pôles. Communication entre pôles, respect des délais, gestion des imprévus : exactement les compétences qu'on attend en entreprise.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Compétences acquises</div>
+          <div class="project-skills-list">
+            <span class="skill-tag">Gestion événementielle</span>
+            <span class="skill-tag">Travail en grande équipe</span>
+            <span class="skill-tag">Coordination</span>
+            <span class="skill-tag">Communication interne</span>
+            <span class="skill-tag">Gestion du temps</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJET 3 — GEYA WEEK -->
+<section class="section" id="p-geya" style="padding-top: 0;">
+  <div class="container">
+    <div class="project-card fade-in">
+      <div class="project-visual">
+        <div class="project-visual-top">
+          <span class="project-tag">Projet 03 · GEYA Week</span>
+          <h3>GEYA Week</h3>
+          <div class="project-meta">Construire l'IUT GEA futuriste</div>
+        </div>
+        <div class="project-illustration">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <div class="project-section">
+          <div class="project-section-label">Description</div>
+          <p>
+            La GEYA Week est une semaine intense où toute la promo travaille sur un projet commun. Notre défi : <strong>imaginer et présenter l'IUT GEA du futur</strong>. Un projet immersif, en compétition entre groupes, avec des intervenants professionnels et des étudiants de deuxième année pour nous coacher.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">L'anecdote</div>
+          <p>
+            Tout ne s'est pas passé comme prévu. Nous avons vécu un vrai moment de <strong>gestion du stress</strong> quand notre maquette n'était pas à la hauteur de nos attentes. Erine et moi avons fini par décompresser en évacuant quelques cartons vers les bennes. Ce moment fait partie de l'expérience, et on en rit encore.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Illustration</div>
+          <div class="geya-illustration">
+            <img src="assets/images/photo8_geyaweek.jpg" alt="GEYA Week — moment d'évacuation du stress">
+          </div>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Ce que j'en retiens</div>
+          <p>
+            La GEYA Week m'a appris à <strong>gérer la pression sous contrainte de temps</strong>. Avec une semaine pour livrer un projet ambitieux, on apprend vite à prioriser. Et à savoir relâcher la pression pour mieux repartir.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Compétences acquises</div>
+          <div class="project-skills-list">
+            <span class="skill-tag">Gestion du stress</span>
+            <span class="skill-tag">Sprint projet</span>
+            <span class="skill-tag">Créativité</span>
+            <span class="skill-tag">Esprit d'équipe</span>
+            <span class="skill-tag">Pitch & soutenance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJET 4 — 4L SANS FREINS -->
+<section class="section" id="p-4l" style="padding-top: 0; padding-bottom: 8rem;">
+  <div class="container">
+    <div class="project-card project-card-live fade-in">
+      <div class="project-visual">
+        <div class="project-visual-top">
+          <span class="project-tag">Projet 04 · Raid solidaire</span>
+          <h3>4L sans freins</h3>
+          <div class="project-meta">Biarritz → Marrakech · 17 – 28 février 2027</div>
+          <div class="live-badge"><span class="live-dot"></span>En cours de lancement</div>
+        </div>
+        <div class="project-illustration">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M3 17h18M5 17V8h14v9M7 8V6h10v2M6 13h2M16 13h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <div class="project-section">
+          <div class="project-section-label">Le projet</div>
+          <p>
+            Avec trois camarades de l'IUT, nous préparons notre participation à la <strong>30ᵉ édition du 4L Trophy</strong>, du 17 au 28 février 2027 : un raid solidaire étudiant qui traverse la France, l'Espagne et le Maroc à bord de Renault 4. Au-delà du défi sportif et logistique, l'objectif est d'acheminer des <strong>fournitures scolaires</strong> pour des enfants au Maroc.
+          </p>
+          <p style="margin-top: 0.75rem;">
+            Pour porter le projet, nous avons créé l'association <strong>4L sans freins</strong>, déclarée en préfecture du Loiret. Deux équipages, deux 4L, et un départ qui se prépare dès maintenant.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Où en est le projet</div>
+          <ol class="progress-steps">
+            <li class="is-done"><span class="ps-state">Fait</span><strong>Lancement</strong><em>Équipe formée, rôles répartis, association déclarée.</em></li>
+            <li class="is-now"><span class="ps-state">En cours</span><strong>Sponsors et partenaires</strong><em>Démarchage d'entreprises, dossier et contrat de sponsoring, suivi des contacts.</em></li>
+            <li class="is-now"><span class="ps-state">En cours</span><strong>Financement</strong><em>Budget prévisionnel, plan de financement, actions de collecte (lotos, soirée casino…).</em></li>
+            <li><span class="ps-state">À venir</span><strong>Fournitures et logistique</strong><em>Collecte du matériel scolaire, achat et préparation des deux 4L.</em></li>
+            <li class="is-goal"><span class="ps-state">Février 2027</span><strong>Départ de Biarritz</strong><em>Douze jours de raid jusqu'à Marrakech.</em></li>
+          </ol>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">L'équipage · 4 rôles, une mission</div>
+          <div class="team-grid">
+            <div class="team-member">
+              <div class="team-member-role">Président</div>
+              <div class="team-member-name">Maxime Lorne</div>
+              <div class="team-member-task">Pilotage de l'association, stratégie globale, partenariats institutionnels.</div>
+            </div>
+            <div class="team-member team-member-highlight">
+              <div class="team-member-role">Trésorier</div>
+              <div class="team-member-name">Nohlan Busson</div>
+              <div class="team-member-task">Budget prévisionnel, plan de financement, suivi des recettes et des dépenses.</div>
+              <div class="team-member-badge">Moi</div>
+            </div>
+            <div class="team-member">
+              <div class="team-member-role">Sponsors</div>
+              <div class="team-member-name">Kerian Le Scaon</div>
+              <div class="team-member-task">Démarchage des entreprises, dossiers de partenariat, contreparties.</div>
+            </div>
+            <div class="team-member">
+              <div class="team-member-role">Communication</div>
+              <div class="team-member-name">Erine Daudin</div>
+              <div class="team-member-task">Réseaux sociaux, identité visuelle, événements de financement.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Sponsors et partenaires</div>
+          <p>
+            Trouver des partenaires est l'enjeu majeur de cette phase. Nous démarchons les entreprises locales et notre réseau avec un dossier de sponsoring, proposons un contrat de partenariat avec des contreparties définies, et suivons chaque contact dans un tableau : à contacter, contacté, réponse reçue, en discussion, partenaire.
+          </p>
+          <div class="partners-slot">
+            <span class="todo">Logos et noms des partenaires confirmés à ajouter</span>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Budget prévisionnel</div>
+          <div class="budget-grid">
+            <div class="budget-item">
+              <div class="budget-amount">7 380 €</div>
+              <div class="budget-label">Inscriptions</div>
+              <div class="budget-desc">2 × 3 690 € pour les deux 4L engagées</div>
+            </div>
+            <div class="budget-item">
+              <div class="budget-amount">&gt; 5 000 €</div>
+              <div class="budget-label">Achat des 4L</div>
+              <div class="budget-desc">Deux véhicules à acheter et à préparer</div>
+            </div>
+            <div class="budget-item">
+              <div class="budget-amount">~ 1 000 €</div>
+              <div class="budget-label">Essence et péages</div>
+              <div class="budget-desc">Trajet France – Maroc</div>
+            </div>
+            <div class="budget-item">
+              <div class="budget-amount">~ 500 €</div>
+              <div class="budget-label">Matériel</div>
+              <div class="budget-desc">Équipement de course et de bivouac</div>
+            </div>
+          </div>
+          <p class="budget-total">Total estimé avec les autres dépenses : <strong>environ 25 000 €</strong>. <span class="todo">Détail des autres dépenses à compléter</span></p>
+          <p style="margin-top: 0.75rem;">
+            En tant que trésorier, je construis le budget, le plan de financement et le suivi des dépenses et des recettes. C'est l'occasion d'appliquer à un projet réel ce que j'apprends en cours et en alternance.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Une aventure humaine et solidaire</div>
+          <p>
+            Le 4L Trophy, c'est d'abord un engagement : collecter et apporter du matériel scolaire à des enfants qui en ont besoin, porter une association à quatre et représenter le BUT GEA d'Orléans. C'est aussi apprendre à s'organiser ensemble sur la durée, à se répartir les rôles et à tenir un planning commun.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Pour suivre l'aventure</div>
+          <div class="doc-links">
+            <a href="https://maxlrn20-cmd.github.io/4Lsansfreins45/" target="_blank" rel="noopener" class="doc-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Visiter le site 4L sans freins
+            </a>
+            <a href="assets/documents/Projet_4L_Trophy.pdf" target="_blank" rel="noopener" class="doc-link outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Voir le dossier projet
+            </a>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Ce que j'apprends déjà</div>
+          <p>
+            Le projet n'a pas encore pris la route, mais il m'apprend déjà beaucoup. Gérer l'argent d'une association, convaincre des entreprises, avancer à quatre avec un calendrier serré : c'est <strong>l'école du concret</strong>, en autonomie. Et c'est un projet profondément humain, qui rappelle pourquoi on s'engage.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <div class="project-section-label">Compétences mobilisées</div>
+          <div class="project-skills-list">
+            <span class="skill-tag">Gestion budgétaire</span>
+            <span class="skill-tag">Trésorerie d'association</span>
+            <span class="skill-tag">Recherche de sponsors</span>
+            <span class="skill-tag">Gestion de projet</span>
+            <span class="skill-tag">Travail en équipe</span>
+            <span class="skill-tag">Engagement solidaire</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
+  <div class="stars" data-count="40"></div>
+  <div class="container" style="position: relative; z-index: 1;">
+    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Cap sur le monde pro</h2>
+    <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
+      Mon alternance chez BPM Agri Centre, mon CV et mon stage chez Servier Industries.
+    </p>
+    <a href="#professionnel" data-section="professionnel" class="btn btn-primary">
+      Voir l'expérience pro
+      <span class="btn-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+</div>
+
+
+<!-- ============================================
+     PAGE PROFESSIONNEL
+     ============================================ -->
+<div class="spa-page" data-page="professionnel">
+
+<header class="page-header">
+  <div class="stars" data-count="60"></div>
+  <div class="container">
+    <div class="page-header-content fade-in visible">
+      <div class="escale-number">Escale 04 · Professionnel</div>
+      <h1 class="page-title">
+        <span class="normal">Quatrième escale</span>
+        Le monde pro
+      </h1>
+      <p class="page-subtitle">De mon stage au Service Achat de Servier Industries à mon alternance d'apprenti comptable chez BPM Agri Centre : deux immersions, deux métiers de la gestion.</p>
+      <div class="page-header-meta">
+        <span>Porte E15</span>
+        <span>Durée · 15 min</span>
+        <span>BPM Agri Centre · Servier Industries</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ALTERNANCE BPM AGRI CENTRE -->
+<section class="section alt-section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mon alternance · 2026 – 2027</div>
+      <h2 class="section-title">Apprenti comptable chez BPM Agri Centre</h2>
+      <p class="section-lead">Depuis la rentrée 2026, je partage mon temps entre l'IUT d'Orléans et BPM Agri Centre, à Mer. Après deux premières semaines en juillet, l'alternance a vraiment démarré en septembre.</p>
+    </div>
+
+    <div class="alt-grid">
+      <div class="alt-card alt-card-main fade-in">
+        <div class="alt-card-head">
+          <div class="stage-card-logo">B</div>
+          <div>
+            <h3>BPM Agri Centre</h3>
+            <p>Service comptabilité · Mer (41)</p>
+          </div>
+        </div>
+        <div class="alt-facts">
+          <div><span>Poste</span><strong>Apprenti comptable</strong></div>
+          <div><span>Début</span><strong>Juillet 2026</strong></div>
+          <div><span>Rythme</span><strong><span class="todo">à compléter</span></strong></div>
+          <div><span>Tuteur</span><strong><span class="todo">à compléter</span></strong></div>
+        </div>
+      </div>
+
+      <div class="alt-card fade-in delay-1">
+        <div class="alt-label">L'entreprise</div>
+        <p>BPM Agri est un réseau de plus de 30 concessions de machinisme agricole de proximité, partenaire historique de <strong>John Deere</strong> pour la vente, la réparation et l'entretien. L'entreprise accompagne aussi les agriculteurs dans l'agriculture de précision : GPS, guidage satellite, drones.</p>
+      </div>
+
+      <div class="alt-card fade-in delay-2">
+        <div class="alt-label">Mes missions</div>
+        <ul class="alt-list">
+          <li>Travaux de comptabilité au sein du service</li>
+          <li>Suivi d'une partie des frais généraux</li>
+          <li><span class="todo">Autres missions à compléter</span></li>
+        </ul>
+      </div>
+
+      <div class="alt-card fade-in delay-3">
+        <div class="alt-label">Ce que j'apprends</div>
+        <p><span class="todo">À compléter : tes premiers apprentissages en entreprise (outils, logiciels, méthodes, savoir-être)</span></p>
+        <p class="alt-note">En cours, j'analyse aussi la stratégie de BPM Agri dans un dossier dédié : domaines d'activité, PESTEL, cinq forces de Porter, forces et faiblesses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CV -->
+<section class="section cv-section" style="background: var(--cream-deep);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mon CV</div>
+      <h2 class="section-title">Mon parcours pro & étudiant</h2>
+      <p class="section-lead">L'essentiel de mon profil : formation, expériences professionnelles et bénévoles, compétences.</p>
+    </div>
+
+    <div class="cv-actions fade-in">
+      <a href="assets/documents/CV_BUSSON_Nohlan.pdf" target="_blank" rel="noopener" class="doc-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Télécharger mon CV (PDF)
+      </a>
+      <span class="todo">À faire : remplacer le PDF par le CV à jour (BUT 2, alternance)</span>
+    </div>
+
+    <div class="cv-card fade-in">
+      <div class="cv-header">
+        <div>
+          <div class="cv-name">Nohlan Busson</div>
+          <div class="cv-role">Étudiant en BUT GEA (2ᵉ année) · Apprenti comptable</div>
+        </div>
+        <div class="cv-contact">
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Gidy (45), Loiret</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> nohlan.busson45@gmail.com</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 07 78 52 24 42</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Permis B · véhiculé</span>
+        </div>
+      </div>
+
+      <div class="cv-grid">
+        <div class="cv-block">
+          <h4>Formations</h4>
+          <div class="cv-item">
+            <div class="cv-item-period">2026 — 2027</div>
+            <div class="cv-item-title">BUT GEA · 2ᵉ année en alternance</div>
+            <div class="cv-item-desc">IUT d'Orléans · Université d'Orléans. Parcours : <span class="todo">à compléter</span></div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2025 — 2026</div>
+            <div class="cv-item-title">BUT GEA · 1ʳᵉ année</div>
+            <div class="cv-item-desc">IUT d'Orléans · Gestion des entreprises et des administrations.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">Juin 2025</div>
+            <div class="cv-item-title">Baccalauréat général</div>
+            <div class="cv-item-desc">Lycée Pothier, Orléans. Spécialités mathématiques et SES.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2022 — 2025</div>
+            <div class="cv-item-title">Lycée général</div>
+            <div class="cv-item-desc">Lycée Pothier, Orléans, avec HGGSP en spécialité supplémentaire.</div>
+          </div>
+        </div>
+
+        <div class="cv-block">
+          <h4>Expériences</h4>
+          <div class="cv-item">
+            <div class="cv-item-period">Depuis juillet 2026 · Alternance</div>
+            <div class="cv-item-title">BPM Agri Centre — Apprenti comptable</div>
+            <div class="cv-item-desc">Comptabilité, suivi d'une partie des frais généraux. Mer (41).</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2026 — 2027 · Association</div>
+            <div class="cv-item-title">4L sans freins — Trésorier</div>
+            <div class="cv-item-desc">Budget prévisionnel, plan de financement et recherche de sponsors pour le 4L Trophy 2027.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">Janvier — février 2026 · Stage</div>
+            <div class="cv-item-title">Servier Industries — Service Achat</div>
+            <div class="cv-item-desc">Négociation, appels d'offres, mise en place de contrats, gestion de catégorie. Découverte des services Supply, Factory et Communication.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">Juillet — Août 2025</div>
+            <div class="cv-item-title">Manutention / Logistique — Intérim</div>
+            <div class="cv-item-desc">Chargement et déchargement de marchandises, mise en rayon, respect des procédures logistiques et standards.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2023 — 2025 · Bénévolat</div>
+            <div class="cv-item-title">Encadrement Tennis</div>
+            <div class="cv-item-desc">Animation d'entraînements de tennis pour les jeunes : ateliers, exercices techniques et physiques.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2024 — 2025 · Bénévolat</div>
+            <div class="cv-item-title">Septors Handball — Vente</div>
+            <div class="cv-item-desc">Vente et promotion de vêtements lors de matchs professionnels, conseil client, gestion de caisse.</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-period">2022 — 2024 · Bénévolat</div>
+            <div class="cv-item-title">Septors Handball — Accueil</div>
+            <div class="cv-item-desc">Accueil du public, contrôle des billets, orientation des spectateurs.</div>
+          </div>
+        </div>
+
+        <div class="cv-block">
+          <h4>Langues & outils</h4>
+          <div class="cv-item">
+            <div class="cv-item-title">Langues</div>
+            <div class="cv-item-desc">Anglais — niveau scolaire<br>Espagnol — niveau scolaire</div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-title">Logiciels</div>
+            <div class="cv-item-desc">PowerPoint · Excel · Word · <span class="todo">logiciel comptable utilisé en alternance</span></div>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item-title">Profil</div>
+            <div class="cv-item-desc">Dynamique, souriant, avec un excellent sens du contact. Adaptable et rigoureux, aujourd'hui en alternance en comptabilité.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE SERVIER -->
+<section class="section stage-section">
+  <div class="container">
+    <div class="stars" data-count="40"></div>
+    <div class="section-header fade-in">
+      <div class="eyebrow" style="color: var(--gold);"><span class="eyebrow-line" style="background: var(--gold);"></span>Focus stage</div>
+      <h2 class="section-title" style="color: var(--cream);">Mon stage chez Servier Industries</h2>
+      <p class="section-lead" style="color: rgba(245, 240, 230, 0.78);">Quatre semaines au cœur du Service Achat d'un grand groupe pharmaceutique français, du <strong style="color: var(--gold);">19 janvier au 13 février 2026</strong> à Gidy. Une expérience qui a changé ma vision du monde professionnel.</p>
+    </div>
+
+    <!-- HERO STAGE -->
+    <div class="stage-hero fade-in">
+      <div class="stage-info">
+        <h2>Servier Industries — Service Achat</h2>
+        <p>
+          Stage sur le site de <strong>Gidy (45)</strong>, au Service Achat de Servier Industries, branche industrielle d'un grand laboratoire pharmaceutique français <strong>indépendant</strong> présent dans <strong>près de 130 pays</strong>. Une immersion dans un métier souvent méconnu mais stratégique : celui de l'acheteur en environnement pharmaceutique.
+        </p>
+        <p style="margin-top: 1rem;">
+          Maître de stage : <strong>M. Geoffroy Palierne</strong>, directeur achats. Tuteur académique : <strong>M. Jean-Marc Lairaudat</strong>.
+        </p>
+      </div>
+      <div class="stage-card">
+        <div class="stage-card-header">
+          <div class="stage-card-logo">S</div>
+          <div class="stage-card-info">
+            <h4>Servier Industries</h4>
+            <p>Service Achat · 19/01 — 13/02 2026</p>
+          </div>
+        </div>
+        <div class="stage-mission">
+          <div class="stage-mission-label">Missions principales</div>
+          <div class="stage-mission-text">
+            Négociation · appels d'offres · mise en place de contrats · gestion de catégorie · revue d'activité fournisseurs · prospection sur les caisses américaines · découverte des services Supply, Factory et Communication.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MISSIONS DÉTAILLÉES -->
+    <div class="section-header fade-in" style="margin-top: 3rem;">
+      <div class="eyebrow" style="color: var(--gold);"><span class="eyebrow-line" style="background: var(--gold);"></span>Mes missions au quotidien</div>
+      <h3 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: 1.8rem; margin-top: 0.5rem;">Six axes de travail</h3>
+    </div>
+
+    <div class="stage-grid fade-in">
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h4>Négociation fournisseurs</h4>
+        <p>Accompagnement des acheteurs lors des phases de <strong>négociation</strong> avec les fournisseurs : préparation des dossiers, analyse des offres, suivi des conditions tarifaires.</p>
+      </div>
+
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h4>Appels d'offres</h4>
+        <p>Participation à la construction et au lancement d'<strong>appels d'offres</strong> : cahiers des charges, grilles d'évaluation, comparaison des fournisseurs.</p>
+      </div>
+
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h4>Mise en place de contrats</h4>
+        <p>Suivi de la formalisation contractuelle : préparation, validation interne, application des clauses négociées, archivage des contrats fournisseurs.</p>
+      </div>
+
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        </div>
+        <h4>Prospection fournisseurs</h4>
+        <p>Recherche de prospects pour préparer un appel d'offres sur les <strong>caisses américaines</strong>, afin de ne plus dépendre d'un seul fournisseur.</p>
+      </div>
+
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h4>Revues d'activité</h4>
+        <p>Préparation des <strong>revues d'activité fournisseurs</strong> : indicateurs de performance, qualité, délais.</p>
+      </div>
+
+      <div class="stage-block">
+        <div class="stage-block-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <h4>Tendances achat 2025</h4>
+        <p>Préparation et animation d'une présentation orale sur les <strong>tendances achat 2025</strong> devant l'équipe : sécurisation, RSE, IA, gestion des risques fournisseurs.</p>
+      </div>
+    </div>
+
+    <!-- CONTEXTE SERVIER -->
+    <div class="stage-context fade-in">
+      <div class="stage-context-header">
+        <div class="eyebrow" style="color: var(--gold);">
+          <span class="eyebrow-line" style="background: var(--gold);"></span>
+          L'environnement Servier
+        </div>
+        <h3 class="stage-context-title">Un grand groupe, en chiffres</h3>
+      </div>
+      <div class="stage-context-grid">
+        <div>
+          <div class="stage-context-num">6,86 Md€</div>
+          <div class="stage-context-lbl">CA Groupe 2024/25 (+16,2 %)</div>
+        </div>
+        <div>
+          <div class="stage-context-num">28,2 %</div>
+          <div class="stage-context-lbl">Marge EBITDA opérationnelle</div>
+        </div>
+        <div>
+          <div class="stage-context-num">130</div>
+          <div class="stage-context-lbl">Pays où Servier est présent</div>
+        </div>
+        <div>
+          <div class="stage-context-num">20 000</div>
+          <div class="stage-context-lbl">Collaborateurs dans le monde</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESSUS ANALYSÉ -->
+    <div class="section-header fade-in" style="margin-top: 4rem;">
+      <div class="eyebrow" style="color: var(--gold);"><span class="eyebrow-line" style="background: var(--gold);"></span>Mon processus analysé</div>
+      <h3 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: 1.8rem; margin-top: 0.5rem;">Plan d'action anti mono-fournisseur</h3>
+      <p class="section-lead" style="color: rgba(245, 240, 230, 0.78);">Cas concret : les <strong style="color: var(--gold);">caisses américaines</strong>, achetées auprès d'un fournisseur unique, ce qui représentait un vrai risque. Voici les dix étapes du processus que j'ai accompagné pour sécuriser l'approvisionnement.</p>
+    </div>
+
+    <div class="fade-in" style="background: rgba(245, 240, 230, 0.05); border: 1px solid rgba(201, 169, 97, 0.2); border-radius: 16px; padding: 2rem; margin-top: 1.5rem;">
+      <img src="assets/stage/processus_achat.png" alt="Schéma du processus achat" style="width: 100%; max-width: 500px; margin: 0 auto; display: block; border-radius: 12px; background: white; padding: 1rem;">
+      <p style="text-align: center; color: rgba(245, 240, 230, 0.5); font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 1.5rem;">Schéma du processus achat — extrait de mon rapport de stage</p>
+    </div>
+
+    <!-- GALERIE STAGE -->
+    <div class="section-header fade-in" style="margin-top: 4rem;">
+      <div class="eyebrow" style="color: var(--gold);"><span class="eyebrow-line" style="background: var(--gold);"></span>Quelques souvenirs</div>
+      <h3 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: 1.8rem; margin-top: 0.5rem;">Les moments forts du stage</h3>
+    </div>
+
+    <div class="stage-gallery fade-in">
+      <div class="stage-gallery-item">
+        <img src="assets/stage/journee_grepic.jpg" alt="Journée GREPIC avec les collaborateurs">
+        <div class="stage-gallery-caption">Journée GREPIC · Présentation du site</div>
+      </div>
+      <div class="stage-gallery-item">
+        <img src="assets/stage/voeux_direction.jpg" alt="Cérémonie des vœux">
+        <div class="stage-gallery-caption">Cérémonie des vœux · Janvier 2026</div>
+      </div>
+      <div class="stage-gallery-item">
+        <img src="assets/stage/comite_executif.jpg" alt="Comité exécutif Servier">
+        <div class="stage-gallery-caption">Comité exécutif du groupe Servier</div>
+      </div>
+    </div>
+
+    <!-- RAPPORT DE STAGE -->
+    <div class="fade-in" style="text-align: center; margin-top: 3rem;">
+      <a href="assets/documents/Rapport_de_stage_Servier_BUSSON_Nohlan.pdf" target="_blank" rel="noopener" class="doc-link" style="background: var(--gold); color: var(--navy-deep);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        Lire le rapport de stage complet (PDF)
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ANALYSE RÉFLEXIVE -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Mon bilan</div>
+      <h2 class="section-title">Ce que ce stage m'a vraiment apporté</h2>
+      <p class="section-lead">Au-delà des missions, ce stage m'a fait progresser sur trois plans.</p>
+    </div>
+
+    <div class="reflexive-grid">
+      <div class="reflexive-card fade-in">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3>Personnellement</h3>
+        <p>J'ai découvert des capacités que je ne me connaissais pas : adaptation, prise de décision, gestion de la complexité. Des choses que je ne pensais pas savoir faire, et que j'ai réussies grâce au soutien de l'équipe.</p>
+      </div>
+
+      <div class="reflexive-card fade-in delay-1">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3>Intellectuellement</h3>
+        <p>J'ai appris énormément sur le métier d'acheteur, sur la stratégie d'entreprise et sur les processus industriels. Des connaissances que j'aurais difficilement pu acquérir uniquement en cours.</p>
+      </div>
+
+      <div class="reflexive-card fade-in delay-2">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h3>Dans mon orientation</h3>
+        <p>Ce stage a confirmé mon choix du BUT GEA et m'a ouvert à des métiers de la gestion que je connaissais mal, au-delà du commerce que je visais au départ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
+  <div class="stars" data-count="40"></div>
+  <div class="container" style="position: relative; z-index: 1;">
+    <div class="eyebrow" style="justify-content: center;">Dernière escale</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Et la suite ?</h2>
+    <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
+      Le bilan à mi-parcours, mes objectifs pour cette année et la suite du voyage.
+    </p>
+    <a href="#conclusion" data-section="conclusion" class="btn btn-primary">
+      Voir l'avenir
+      <span class="btn-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+</div>
+
+
+<!-- ============================================
+     PAGE CONCLUSION
+     ============================================ -->
+<div class="spa-page" data-page="conclusion">
+
+<!-- HERO CONCLUSION -->
+<section class="conclusion-hero">
+  <div class="stars" data-count="80"></div>
+  <div class="container">
+    <div class="conclusion-content fade-in visible">
+      <div class="escale-number">Escale 05 · Avenir</div>
+      <h1 class="conclusion-title">
+        Le voyage<br><span class="accent">continue.</span>
+      </h1>
+      <p class="conclusion-quote">
+        « Ce voyage ne représente pas une arrivée, mais le début d'une autre aventure. »
+      </p>
+      <p style="color: rgba(245, 240, 230, 0.78); line-height: 1.75; max-width: 600px; margin: 0 auto;">
+        Une première année de BUT GEA, un stage qui m'a marqué, une alternance en comptabilité et un raid solidaire en préparation. Voici le bilan à mi-parcours, et la suite du voyage.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- BILAN -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Bilan à mi-parcours</div>
+      <h2 class="section-title">Ce que j'emporte avec moi</h2>
+      <p class="section-lead">Trois enseignements de mon parcours jusqu'ici, académiques autant qu'humains.</p>
+    </div>
+
+    <div class="reflexive-grid">
+      <div class="reflexive-card fade-in">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Le concret avant tout</h3>
+        <p>Les SAÉ, le stage, le 4L Trophy : ce que j'ai le mieux retenu vient du concret. C'est en faisant que j'apprends, et c'est ce qui m'a confirmé que l'alternance était la suite logique.</p>
+      </div>
+
+      <div class="reflexive-card fade-in delay-1">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Le collectif compte</h3>
+        <p>Mes plus grands apprentissages sont venus du collectif : l'équipe AFCB, l'équipage 4L sans freins, l'équipe achats de Servier et aujourd'hui le service comptable de BPM Agri Centre.</p>
+      </div>
+
+      <div class="reflexive-card fade-in delay-2">
+        <div class="reflexive-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <h3>Une orientation qui se précise</h3>
+        <p>Je suis arrivé en BUT GEA attiré par le commerce. Le stage m'a fait découvrir les achats, l'alternance me plonge dans la comptabilité. Chaque expérience élargit ma vision de la gestion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EN VOL : BUT 2 -->
+<section class="next-flight-section">
+  <div class="container">
+    <div class="section-header fade-in" style="text-align: center;">
+      <div class="eyebrow" style="justify-content: center;"><span class="eyebrow-line"></span>En vol</div>
+      <h2 class="section-title">Ma deuxième année, en cours</h2>
+      <p class="section-lead" style="margin: 0 auto;">BUT 2 en alternance et 4L Trophy : une année chargée, et c'est tant mieux.</p>
+    </div>
+
+    <div class="next-flight fade-in">
+      <div class="next-flight-header">
+        <div>
+          <div class="next-flight-label">Vol PORT-2026 · BUT 2</div>
+          <div class="next-flight-title">Alternance en cours · BPM Agri Centre</div>
+        </div>
+        <div class="next-flight-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+        </div>
+      </div>
+      <div class="next-flight-body">
+        <p>
+          Depuis la rentrée 2026, j'alterne entre l'IUT d'Orléans et <strong style="color: var(--gold);">BPM Agri Centre</strong>, où je suis apprenti comptable. En parallèle, je prépare avec mon équipage le départ du <strong style="color: var(--gold);">4L Trophy, en février 2027</strong>.
+        </p>
+        <p style="margin-top: 1rem;">
+          Ce que j'apporte : de l'énergie, le sens du contact, de l'adaptabilité et l'envie d'apprendre vite. Après le BUT : <span class="todo">projet à compléter</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="directions-grid">
+      <div class="direction-card fade-in">
+        <div class="direction-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <div class="direction-name">Réussir mon BUT 2</div>
+        <div class="direction-desc">Tenir le rythme de l'alternance et valider mon année.</div>
+      </div>
+
+      <div class="direction-card fade-in delay-1">
+        <div class="direction-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <div class="direction-name">Progresser en comptabilité</div>
+        <div class="direction-desc">Gagner en autonomie et en rigueur au sein du service comptable de BPM Agri Centre.</div>
+      </div>
+
+      <div class="direction-card fade-in delay-2">
+        <div class="direction-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17h18M5 17V8h14v9M7 8V6h10v2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+        </div>
+        <div class="direction-name">Mener le 4L jusqu'au bout</div>
+        <div class="direction-desc">Boucler le financement, préparer les deux 4L et rallier Marrakech en février 2027.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANIMATION DÉCOLLAGE & CONCLUSION FINALE -->
+<section class="conclusion-final">
+  <div class="stars" data-count="60"></div>
+  <div class="container">
+    <div class="conclusion-final-content fade-in">
+      <div class="eyebrow" style="justify-content: center;">Bon vol</div>
+      <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: clamp(2rem, 4vw, 2.8rem); margin: 1rem 0;">Merci d'avoir fait le voyage avec moi.</h2>
+
+      <div class="takeoff-animation">
+        <div class="takeoff-runway"></div>
+        <div class="takeoff-plane">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+        </div>
+      </div>
+
+      <p class="conclusion-final-quote">
+        « Si ce portfolio vous a donné un aperçu sincère de qui je suis, de ce que j'ai fait et de ce que je construis, alors le pari est gagné. La suite s'écrit maintenant, entre l'IUT, l'entreprise et les routes du Maroc. »
+      </p>
+
+      <div class="signature-line"></div>
+      <div class="signature-name">Nohlan Busson</div>
+      <div class="signature-role">BUT GEA 2ᵉ année · IUT d'Orléans · Apprenti comptable chez BPM Agri Centre</div>
+
+      <div class="conclusion-final-meta">
+        <div class="meta-card">
+          <div class="meta-label">Vol en cours</div>
+          <div class="meta-value">BUT 2 · 2026-2027</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Prochain départ</div>
+          <div class="meta-value">Biarritz · février 2027</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Destination</div>
+          <div class="meta-value">Marrakech · 4L Trophy</div>
+        </div>
+      </div>
+
+      <div class="conclusion-thanks">
+        <p>Merci pour votre lecture, et à très vite.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+</main>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Nohlan Busson · Portfolio BUT GEA · Version de travail</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================
+     ÉLÉMENTS SPA — Progress + scroll + transition
+     ============================================ -->
+<div class="flight-progress" id="flightProgress">
+  <div class="flight-progress-inner">
+    <button class="progress-dot active" data-section="accueil" aria-label="Accueil">
+      <span class="dot-inner"></span>
+      <span class="dot-label">Accueil</span>
+    </button>
+    <button class="progress-dot" data-section="qui-suis-je" aria-label="À propos">
+      <span class="dot-inner"></span>
+      <span class="dot-label">À propos</span>
+    </button>
+    <button class="progress-dot" data-section="parcours" aria-label="Parcours">
+      <span class="dot-inner"></span>
+      <span class="dot-label">Parcours</span>
+    </button>
+    <button class="progress-dot" data-section="competences" aria-label="Compétences">
+      <span class="dot-inner"></span>
+      <span class="dot-label">Compétences</span>
+    </button>
+    <button class="progress-dot" data-section="professionnel" aria-label="Pro">
+      <span class="dot-inner"></span>
+      <span class="dot-label">Pro</span>
+    </button>
+    <button class="progress-dot" data-section="conclusion" aria-label="Conclusion">
+      <span class="dot-inner"></span>
+      <span class="dot-label">Avenir</span>
+    </button>
+  </div>
+</div>
+
+<button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<div class="page-transition" id="pageTransition">
+  <div class="transition-content">
+    <div class="transition-plane">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+    </div>
+    <div class="transition-label">Décollage…</div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
