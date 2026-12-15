@@ -2964,3 +2964,26 @@ section[id^="p-"] { scroll-margin-top: 90px; }
   .invest-cards, .interests-grid { grid-template-columns: 1fr; }
   .page-header.has-photo, .conclusion-hero.has-photo { padding: 8rem 0 3.5rem; }
 }
+
+/* ============================================
+   V4 — Direction 100 % business
+   ============================================ */
+.stars, .hero-clouds { display: none !important; }
+.hero.hero-v2.has-photo {
+  background: linear-gradient(90deg, rgba(7,13,24,0.96) 0%, rgba(7,13,24,0.86) 45%, rgba(7,13,24,0.55) 100%), var(--bg) center / cover no-repeat, var(--navy-deep);
+}
+.mission-band { color: var(--cream); padding: 6rem 0; background: var(--navy-deep); }
+.mission-band.has-photo { background: linear-gradient(180deg, rgba(7,13,24,0.88), rgba(7,13,24,0.95)), var(--bg) center / cover no-repeat, var(--navy-deep); }
+.mission-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1.1; max-width: 900px; margin: 0.5rem 0 3rem; color: var(--cream); }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid rgba(201,164,106,0.35); }
+.pillar { padding: 2rem 2rem 0 0; }
+.pillar + .pillar { padding-left: 2rem; border-left: 1px solid rgba(201,164,106,0.2); }
+.pillar-num { font-family: var(--font-display); font-size: 2.2rem; color: var(--gold); line-height: 1; margin-bottom: 1rem; }
+.pillar h3 { font-size: 1.05rem; font-weight: 600; letter-spacing: 0.02em; margin-bottom: 0.6rem; color: var(--cream); }
+.pillar p { color: #B9C0CB; line-height: 1.7; font-size: 0.95rem; }
+.transition-monogram { width: 72px; height: 72px; border: 1px solid var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.6rem; color: var(--gold); animation: none !important; transform: none !important; }
+.next-flight-icon svg { color: var(--gold); }
+@media (max-width: 900px) {
+  .pillars { grid-template-columns: 1fr; }
+  .pillar, .pillar + .pillar { padding: 1.75rem 0; border-left: 0; border-bottom: 1px solid rgba(201,164,106,0.2); }
+}
