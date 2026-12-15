@@ -8,7 +8,7 @@
 <meta name="description" content="Portfolio interactif de Nohlan Busson, étudiant en BUT GEA (2e année) à l'IUT d'Orléans, alternant comptable chez BPM Agri Centre.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23070D18' stroke='%23C9A46A'/%3E%3Ctext x='16' y='21' font-size='13' text-anchor='middle' fill='%23C9A46A' font-family='Georgia'%3ENB%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -42,7 +42,7 @@
 <div class="spa-page active" data-page="accueil">
 
 <!-- HERO -->
-<section class="hero hero-v2 has-photo" style="--bg: url('https://images.unsplash.com/photo-1435575653489-b0873ec954e2?auto=format&fit=crop&w=1920&q=70');">
+<section class="hero hero-v2 has-photo" style="--bg: url('https://images.unsplash.com/photo-1617154219393-1a84be367f57?auto=format&fit=crop&w=1920&q=70');">
   <div class="container hero-v2-grid">
     <div class="hero-text fade-in visible">
       <div class="eyebrow"><span class="eyebrow-line"></span>Rapport d'étape · 2026 — 2027</div>
@@ -85,13 +85,23 @@
 <section class="kpi-band">
   <div class="container kpi-grid">
     <div class="kpi"><div class="kpi-label">Formation</div><div class="kpi-value">GEMA</div><div class="kpi-desc">Gestion, entrepreneuriat et management d'activités</div></div>
-    <div class="kpi"><div class="kpi-label">Entreprises</div><div class="kpi-value">02</div><div class="kpi-desc">Servier Industries, BPM Agri Centre</div></div>
-    <div class="kpi"><div class="kpi-label">Projets</div><div class="kpi-value">04</div><div class="kpi-desc">AFCB, Régate, GEYA Week, 4L Trophy</div></div>
+    <div class="kpi"><div class="kpi-label">Entreprises</div><div class="kpi-value" data-count-to="2" data-pad="2">02</div><div class="kpi-desc">Servier Industries, BPM Agri Centre</div></div>
+    <div class="kpi"><div class="kpi-label">Projets</div><div class="kpi-value" data-count-to="4" data-pad="2">04</div><div class="kpi-desc">AFCB, Régate, GEYA Week, 4L Trophy</div></div>
     <div class="kpi"><div class="kpi-label">Responsabilité</div><div class="kpi-value">Trésorier</div><div class="kpi-desc">Association 4L sans freins</div></div>
   </div>
 </section>
 
-<section class="mission-band has-photo" style="--bg: url('https://images.unsplash.com/photo-1511883040705-6011fad9edfc?auto=format&fit=crop&w=1920&q=70');">
+<div class="marquee-structures" aria-label="Structures de mon parcours">
+  <div class="marquee-track">
+    <span>IUT d'Orléans</span><i>◆</i><span>Servier Industries</span><i>◆</i><span>BPM Agri Centre</span><i>◆</i><span>4L sans freins</span><i>◆</i><span>Université d'Orléans</span><i>◆</i>
+    <span aria-hidden="true">IUT d'Orléans</span><i aria-hidden="true">◆</i><span aria-hidden="true">Servier Industries</span><i aria-hidden="true">◆</i><span aria-hidden="true">BPM Agri Centre</span><i aria-hidden="true">◆</i><span aria-hidden="true">4L sans freins</span><i aria-hidden="true">◆</i><span aria-hidden="true">Université d'Orléans</span><i aria-hidden="true">◆</i>
+  </div>
+</div>
+
+<section class="mission-band has-video">
+  <video class="bg-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1511883040705-6011fad9edfc?auto=format&fit=crop&w=1600&q=70" aria-hidden="true">
+    <source src="https://assets.mixkit.co/videos/40654/40654-720.mp4" type="video/mp4">
+  </video>
   <div class="container">
     <div class="eyebrow"><span class="eyebrow-line"></span>Ma ligne directrice</div>
     <h2 class="mission-title">Comprendre les chiffres, piloter une activité, convaincre.</h2>
@@ -166,7 +176,7 @@
 
     <div class="escale-content" data-content="esc5">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=1000&q=70" alt="Tours de bureaux en verre bleu" loading="lazy"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=1000&q=70" alt="Voiture de luxe la nuit en ville" loading="lazy"></div>
         <div class="escale-content-text">
           <h3>Vision</h3>
           <p>Le bilan à mi-parcours, mes objectifs pour ce BUT 2, mes premiers investissements pour l'avenir et le départ du 4L Trophy, en février 2027.</p>
@@ -177,10 +187,11 @@
   </div>
 </section>
 
-<section class="editorial-strip">
-  <figure><img src="https://images.unsplash.com/photo-1603394151492-5e9b974b090b?auto=format&fit=crop&w=900&q=70" alt="Détail d'un costume et d'une montre" loading="lazy"><figcaption><span>Nº 01</span>Rigueur</figcaption></figure>
-  <figure><img src="https://images.unsplash.com/photo-1672380135241-c024f7fbfa13?auto=format&fit=crop&w=900&q=70" alt="Poignée de main lors d'un rendez-vous d'affaires" loading="lazy"><figcaption><span>Nº 02</span>Négociation</figcaption></figure>
-  <figure><img src="https://images.unsplash.com/photo-1658335536574-502b036ed390?auto=format&fit=crop&w=900&q=70" alt="Façades d'immeubles de bureaux vues d'en bas" loading="lazy"><figcaption><span>Nº 03</span>Ambition</figcaption></figure>
+<section class="statement-panel has-photo" style="--bg: url('https://images.unsplash.com/photo-1680251590844-53784815ded4?auto=format&fit=crop&w=1920&q=70');">
+  <div class="container statement-inner">
+    <div class="statement-words"><span>Rigueur</span><span>Négociation</span><span>Ambition</span></div>
+    <p>Trois exigences que je m'applique, en cours comme en entreprise.</p>
+  </div>
 </section>
 
 </div>
@@ -190,7 +201,7 @@
      ============================================ -->
 <div class="spa-page" data-page="qui-suis-je">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1920&q=70');">
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1679487042326-d1b7aae83256?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
       <div class="escale-number">Nº 01 · Profil</div>
@@ -316,7 +327,7 @@
 </section>
 
 <!-- VALEURS -->
-<section class="values-section" style="background: var(--cream-deep);">
+<section class="values-section" style="background: var(--surface-2);">
   <div class="container">
     <div class="section-header fade-in">
       <div class="eyebrow"><span class="eyebrow-line"></span>Mes valeurs</div>
@@ -486,7 +497,7 @@
      ============================================ -->
 <div class="spa-page" data-page="parcours">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1462396240927-52058a6a84ec?auto=format&fit=crop&w=1920&q=70');">
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1535905313417-483b22cb9d03?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
       <div class="escale-number">Nº 02 · Formation</div>
@@ -510,7 +521,7 @@
     <div class="parcours-grid">
       <div class="fade-in">
         <div class="eyebrow"><span class="eyebrow-line"></span>Pourquoi le BUT GEA ?</div>
-        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--navy-deep); margin-bottom: 1.5rem; line-height: 1.15;">Une orientation choisie, pas subie.</h2>
+        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--ink); margin-bottom: 1.5rem; line-height: 1.15;">Une orientation choisie, pas subie.</h2>
         <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem;">
           Après un bac général avec spécialités <strong>maths et SES</strong> au lycée Pothier d'Orléans, j'ai voulu une formation qui me donne des outils concrets : gestion, comptabilité, management, communication. Le BUT GEA répond exactement à ça : pluridisciplinaire, professionnalisant, avec une vraie dimension pratique grâce aux SAÉ, au stage puis à l'alternance.
         </p>
@@ -533,7 +544,7 @@
 </section>
 
 <!-- TIMELINE PARCOURS -->
-<section class="section" style="background: var(--cream-deep);">
+<section class="section" style="background: var(--surface-2);">
   <div class="container">
     <div class="section-header fade-in">
       <div class="eyebrow"><span class="eyebrow-line"></span>Mon chemin</div>
@@ -679,7 +690,7 @@
      ============================================ -->
 <div class="spa-page" data-page="competences">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1758518730037-a16581a040e8?auto=format&fit=crop&w=1920&q=70');">
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1727327132736-e3b647e5489f?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
       <div class="escale-number">Nº 03 · Portefeuille</div>
@@ -703,7 +714,7 @@
     <div class="competences-intro-grid">
       <div class="fade-in">
         <div class="eyebrow"><span class="eyebrow-line"></span>Le concret avant tout</div>
-        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--navy-deep); margin-bottom: 1.5rem; line-height: 1.15;">Apprendre en faisant.</h2>
+        <h2 style="font-family: var(--font-display); font-style: italic; font-size: clamp(2rem, 4vw, 2.8rem); color: var(--ink); margin-bottom: 1.5rem; line-height: 1.15;">Apprendre en faisant.</h2>
         <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem;">
           Le BUT GEA repose beaucoup sur les <strong>SAÉ</strong> (situations d'apprentissage et d'évaluation) : des projets concrets, en équipe, avec de vrais livrables. C'est ce qui rend cette formation aussi vivante.
         </p>
@@ -711,12 +722,43 @@
           Voici les <strong>quatre projets</strong> qui m'ont le plus marqué, chacun avec ses enjeux et ses apprentissages.
         </p>
       </div>
-      <nav class="project-index fade-in delay-1" aria-label="Les quatre projets">
-        <a href="#p-afcb" data-scroll><span>01</span><strong>Dossier AFCB</strong><em>Analyse stratégique</em></a>
-        <a href="#p-regate" data-scroll><span>02</span><strong>La Régate</strong><em>Projet collectif</em></a>
-        <a href="#p-geya" data-scroll><span>03</span><strong>GEYA Week</strong><em>Semaine projet</em></a>
-        <a href="#p-4l" data-scroll class="is-live"><span>04</span><strong>4L sans freins</strong><em>En préparation · février 2027</em></a>
-      </nav>
+    </div>
+  </div>
+  <div class="pc-wrap fade-in">
+    <div class="pc-track" id="pcTrack">
+      <article class="pc-card" tabindex="0">
+        <div class="pc-num">01</div>
+        <div class="pc-tag">Analyse stratégique</div>
+        <h3>Dossier AFCB</h3>
+        <p>Monographie de 36 pages : PESTEL, revue théorique et SWOT d'une association professionnelle.</p>
+        <a href="#p-afcb" data-scroll class="pc-link">Voir le projet →</a>
+      </article>
+      <article class="pc-card" tabindex="0">
+        <div class="pc-num">02</div>
+        <div class="pc-tag">Projet collectif</div>
+        <h3>La Régate</h3>
+        <p>Préparer la participation de l'IUT à la Régate des IUT : planning, budget, communication.</p>
+        <a href="#p-regate" data-scroll class="pc-link">Voir le projet →</a>
+      </article>
+      <article class="pc-card" tabindex="0">
+        <div class="pc-num">03</div>
+        <div class="pc-tag">Semaine projet</div>
+        <h3>GEYA Week</h3>
+        <p>Une semaine pour imaginer et présenter l'IUT GEA du futur, en compétition entre groupes.</p>
+        <a href="#p-geya" data-scroll class="pc-link">Voir le projet →</a>
+      </article>
+      <article class="pc-card is-live" tabindex="0">
+        <div class="pc-num">04</div>
+        <div class="pc-tag">En préparation · février 2027</div>
+        <h3>4L sans freins</h3>
+        <p>Raid solidaire jusqu'à Marrakech. Je suis trésorier de l'association : budget, financement, sponsors.</p>
+        <a href="#p-4l" data-scroll class="pc-link">Voir le projet →</a>
+      </article>
+    </div>
+    <div class="container pc-controls">
+      <button class="pc-btn" data-dir="-1" aria-label="Projet précédent">←</button>
+      <button class="pc-btn" data-dir="1" aria-label="Projet suivant">→</button>
+      <span class="pc-hint">Faites glisser pour parcourir</span>
     </div>
   </div>
 </section>
@@ -1090,7 +1132,7 @@
      ============================================ -->
 <div class="spa-page" data-page="professionnel">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1920&q=70');">
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1645497781181-d6684ebd1863?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
       <div class="escale-number">Nº 04 · Expériences</div>
@@ -1158,7 +1200,7 @@
 </section>
 
 <!-- CV -->
-<section class="section cv-section" style="background: var(--cream-deep);">
+<section class="section cv-section" style="background: var(--surface-2);">
   <div class="container">
     <div class="section-header fade-in">
       <div class="eyebrow"><span class="eyebrow-line"></span>Mon CV</div>
@@ -1403,7 +1445,7 @@
     </div>
 
     <div class="fade-in" style="background: rgba(245, 240, 230, 0.05); border: 1px solid rgba(201, 169, 97, 0.2); border-radius: 16px; padding: 2rem; margin-top: 1.5rem;">
-      <img src="assets/stage/processus_achat.png" alt="Schéma du processus achat" style="width: 100%; max-width: 500px; margin: 0 auto; display: block; border-radius: 12px; background: white; padding: 1rem;">
+      <img src="assets/stage/processus_achat.png" alt="Schéma du processus achat" style="width: 100%; max-width: 500px; margin: 0 auto; display: block; border-radius: 12px; background: var(--surface); padding: 1rem;">
       <p style="text-align: center; color: rgba(245, 240, 230, 0.5); font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 1.5rem;">Schéma du processus achat — extrait de mon rapport de stage</p>
     </div>
 
@@ -1430,7 +1472,7 @@
 
     <!-- RAPPORT DE STAGE -->
     <div class="fade-in" style="text-align: center; margin-top: 3rem;">
-      <a href="assets/documents/Rapport_de_stage_Servier_BUSSON_Nohlan.pdf" target="_blank" rel="noopener" class="doc-link" style="background: var(--gold); color: var(--navy-deep);">
+      <a href="assets/documents/Rapport_de_stage_Servier_BUSSON_Nohlan.pdf" target="_blank" rel="noopener" class="doc-link" style="background: var(--gold); color: var(--ink);">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
         Lire le rapport de stage complet (PDF)
       </a>
@@ -1500,7 +1542,7 @@
 <div class="spa-page" data-page="conclusion">
 
 <!-- HERO CONCLUSION -->
-<section class="conclusion-hero has-photo" style="--bg: url('https://images.unsplash.com/photo-1511883040705-6011fad9edfc?auto=format&fit=crop&w=1920&q=70');">
+<section class="conclusion-hero has-photo" style="--bg: url('https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=1920&q=70');">
   <div class="stars" data-count="80"></div>
   <div class="container">
     <div class="conclusion-content fade-in visible">
@@ -1617,7 +1659,7 @@
 <section class="section invest-section">
   <div class="container invest-grid">
     <figure class="invest-image fade-in">
-      <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=70" alt="Graphique boursier en chandeliers sur un écran" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=70" alt="Écrans de cotations boursières" loading="lazy">
     </figure>
     <div class="invest-text fade-in delay-1">
       <div class="eyebrow"><span class="eyebrow-line"></span>Finances personnelles</div>
@@ -1687,7 +1729,7 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom">
-      <span>© 2026 Nohlan Busson · Portfolio BUT GEA, parcours GEMA · Version de travail · Photos d'ambiance : Unsplash</span>
+      <span>© 2026 Nohlan Busson · Portfolio BUT GEA, parcours GEMA · Version de travail · Photos : Unsplash · Vidéo : Mixkit</span>
     </div>
   </div>
 </footer>
@@ -1724,6 +1766,9 @@
   </div>
 </div>
 
+<div class="read-progress" id="readProgress"></div>
+<div class="lightbox" id="lightbox" hidden><button class="lightbox-close" aria-label="Fermer">×</button><img alt=""><p class="lightbox-caption"></p></div>
+
 <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
@@ -1735,6 +1780,6 @@
   </div>
 </div>
 
-<script src="main.js?v=4"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>
