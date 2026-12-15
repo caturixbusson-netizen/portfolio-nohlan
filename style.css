@@ -3130,3 +3130,4 @@ img.mbti-screenshot, img[src*="photo5_schwartz"], img[src*="processus_achat"] { 
   .statement-panel { padding: 6rem 0; }
   .pc-hint { display: none; }
 }
+.pc-track { scroll-padding-inline: max(1.5rem, calc((100vw - 1200px) / 2 + 1.5rem)); }
