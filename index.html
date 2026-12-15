@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Portfolio étudiant de BUT GEA sur le thème du voyage, en cinq escales : à propos, parcours, compétences, expérience professionnelle et avenir. Navigation par onglets, ambiance carte d'embarquement, photos, projets et documents.">
 <meta name="description" content="Portfolio interactif de Nohlan Busson, étudiant en BUT GEA (2e année) à l'IUT d'Orléans, alternant comptable chez BPM Agri Centre.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c9a961'%3E%3Cpath d='M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,16 +16,16 @@
 <nav class="navbar">
   <div class="nav-container">
     <a href="#accueil" data-section="accueil" class="nav-brand">
-      <span class="nav-brand-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
-      <span class="nav-brand-text"><span class="nav-brand-name">Nohlan Busson</span><span class="nav-brand-sub">BUT GEA · 2026-2027</span></span>
+      <span class="nav-brand-icon monogram">NB</span>
+      <span class="nav-brand-text"><span class="nav-brand-name">Nohlan Busson</span><span class="nav-brand-sub">BUT GEA · Parcours GEMA</span></span>
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#accueil" data-section="accueil" class="nav-link" data-gate="A01"><span>Accueil</span></a></li>
-      <li><a href="#qui-suis-je" data-section="qui-suis-je" class="nav-link" data-gate="B12"><span>À propos</span></a></li>
-      <li><a href="#parcours" data-section="parcours" class="nav-link" data-gate="C03"><span>Parcours</span></a></li>
-      <li><a href="#competences" data-section="competences" class="nav-link" data-gate="D07"><span>Compétences</span></a></li>
-      <li><a href="#professionnel" data-section="professionnel" class="nav-link" data-gate="E15"><span>Pro</span></a></li>
-      <li><a href="#conclusion" data-section="conclusion" class="nav-link" data-gate="F22"><span>Avenir</span></a></li>
+      <li><a href="#qui-suis-je" data-section="qui-suis-je" class="nav-link" data-gate="B12"><span>Profil</span></a></li>
+      <li><a href="#parcours" data-section="parcours" class="nav-link" data-gate="C03"><span>Formation</span></a></li>
+      <li><a href="#competences" data-section="competences" class="nav-link" data-gate="D07"><span>Portefeuille</span></a></li>
+      <li><a href="#professionnel" data-section="professionnel" class="nav-link" data-gate="E15"><span>Expériences</span></a></li>
+      <li><a href="#conclusion" data-section="conclusion" class="nav-link" data-gate="F22"><span>Vision</span></a></li>
     </ul>
     <div class="nav-status"><span class="status-dot"></span><span data-time>10:24</span></div>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
@@ -42,83 +42,73 @@
 <div class="spa-page active" data-page="accueil">
 
 <!-- HERO -->
-<section class="hero">
-  <div class="stars" data-count="80"></div>
-  <div class="hero-clouds">
-    <div class="hero-cloud" style="top: 20%; left: 5%; animation-delay: -5s;"></div>
-    <div class="hero-cloud" style="top: 60%; right: 8%; animation-delay: -12s;"></div>
-    <div class="hero-cloud" style="bottom: 15%; left: 25%; animation-delay: -18s;"></div>
-  </div>
-  <div class="container hero-container">
+<section class="hero hero-v2">
+  <div class="container hero-v2-grid">
     <div class="hero-text fade-in visible">
-      <div class="eyebrow"><span class="eyebrow-line"></span>Vol PORT-2026 · Embarquement immédiat</div>
-      <h1 class="hero-title">Bienvenue<br>à <span class="accent">bord.</span></h1>
+      <div class="eyebrow"><span class="eyebrow-line"></span>Rapport d'étape · 2026 — 2027</div>
+      <h1 class="hero-title">Apprendre,<br>construire,<br><span class="accent">viser plus haut.</span></h1>
       <p class="hero-intro">
-        Salut, moi c'est <strong>Nohlan</strong>. Embarquez avec moi dans ce voyage à travers mon parcours personnel, académique et professionnel. Comme tout bon voyageur, j'aime explorer, faire des rencontres, sortir de ma zone de confort, et raconter ce qui m'a marqué en chemin. Ce portfolio, c'est mon carnet de bord : cinq escales pour découvrir qui je suis, d'où je viens, ce que je construis aujourd'hui et où je veux aller.
+        Je m'appelle <strong>Nohlan Busson</strong>. Étudiant en deuxième année de BUT GEA à l'IUT d'Orléans, parcours <strong>GEMA</strong> (gestion, entrepreneuriat et management d'activités), je suis apprenti comptable chez BPM Agri Centre. Ce portfolio est mon carnet de route : d'où je viens, ce que je construis et où je veux aller.
       </p>
       <div class="hero-actions">
-        <a href="#qui-suis-je" data-section="qui-suis-je" class="btn btn-primary">
-          Décoller maintenant
-          <span class="btn-arrow">→</span>
-        </a>
-        <a href="#competences" data-section="competences" class="btn btn-ghost">
-          Voir mes projets
-        </a>
+        <a href="#qui-suis-je" data-section="qui-suis-je" class="btn btn-primary">Découvrir mon parcours <span class="btn-arrow">→</span></a>
+        <a href="#competences" data-section="competences" class="btn btn-ghost">Voir mes projets</a>
       </div>
       <div class="hero-meta">
-        <span>Pilote · Nohlan Busson</span>
-        <span>Vol · PORT-2026</span>
-        <span>Escales · 5</span>
+        <span>Orléans · 47°54′ N 1°54′ E</span>
+        <span>BUT GEA · GEMA</span>
+        <span>5 rubriques</span>
       </div>
     </div>
+    <figure class="hero-portrait fade-in visible">
+      <img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson">
+      <figcaption><span>Point de départ</span><strong>Orléans</strong><em>Cap sur le monde de l'entreprise</em></figcaption>
+    </figure>
+  </div>
+</section>
 
-    <div class="hero-visual fade-in visible">
-      <div class="boarding-pass">
-        <div class="boarding-pass-header">
-          <div class="boarding-pass-airline">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
-            Boarding Pass
-          </div>
-          <span class="boarding-pass-class">Alternance · 2026</span>
-        </div>
-        <div class="boarding-pass-body">
-          <div class="boarding-pass-photo" style="background-image: url('assets/images/photo1_enfance.jpg');"></div>
-          <div class="boarding-pass-route">
-            <div class="boarding-pass-airport">
-              <div class="airport-code">BUT 2</div>
-              <div class="airport-name">Année en cours</div>
-            </div>
-            <div class="boarding-pass-arrow">
-              <svg width="32" height="20" viewBox="0 0 32 20" fill="currentColor"><path d="M0 10 L24 10 M18 4 L26 10 L18 16" stroke="currentColor" stroke-width="2" fill="none"/></svg>
-            </div>
-            <div class="boarding-pass-airport">
-              <div class="airport-code">4L 27</div>
-              <div class="airport-name">Départ en février</div>
-            </div>
-          </div>
-          <div class="boarding-pass-info">
-            <div class="info-label">Passager</div>
-            <div class="info-value">N. Busson</div>
-          </div>
-          <div class="boarding-pass-info">
-            <div class="info-label">Porte</div>
-            <div class="info-value">A01</div>
-          </div>
-          <div class="boarding-pass-info">
-            <div class="info-label">Date</div>
-            <div class="info-value">2026 — 2027</div>
-          </div>
-          <div class="boarding-pass-info">
-            <div class="info-label">Siège</div>
-            <div class="info-value">2A</div>
-          </div>
-        </div>
-        <div class="boarding-pass-footer">
-          <span>Vol PORT-2026</span>
-          <span class="boarding-pass-barcode">||| | || ||| | ||</span>
-        </div>
-      </div>
-    </div>
+<div class="ticker" aria-label="Indicateurs de parcours">
+  <div class="ticker-track">
+    <span>BUT GEA · GEMA <b class="up">▲ 2ᵉ année</b></span>
+    <span>BPM AGRI CENTRE <b class="up">▲ en poste</b></span>
+    <span>SERVIER · ACHATS <b class="done">● mission accomplie</b></span>
+    <span>4L TROPHY <b class="soon">▲ départ 02·2027</b></span>
+    <span>PEA · CTO <b class="up">▲ épargne long terme</b></span>
+    <span>CDG · JFK · DXB · HND</span>
+    <span aria-hidden="true">BUT GEA · GEMA <b class="up">▲ 2ᵉ année</b></span>
+    <span aria-hidden="true">BPM AGRI CENTRE <b class="up">▲ en poste</b></span>
+    <span aria-hidden="true">SERVIER · ACHATS <b class="done">● mission accomplie</b></span>
+    <span aria-hidden="true">4L TROPHY <b class="soon">▲ départ 02·2027</b></span>
+    <span aria-hidden="true">PEA · CTO <b class="up">▲ épargne long terme</b></span>
+    <span aria-hidden="true">CDG · JFK · DXB · HND</span>
+  </div>
+</div>
+
+<section class="kpi-band">
+  <div class="container kpi-grid">
+    <div class="kpi"><div class="kpi-label">Formation</div><div class="kpi-value">GEMA</div><div class="kpi-desc">Gestion, entrepreneuriat et management d'activités</div></div>
+    <div class="kpi"><div class="kpi-label">Entreprises</div><div class="kpi-value">02</div><div class="kpi-desc">Servier Industries, BPM Agri Centre</div></div>
+    <div class="kpi"><div class="kpi-label">Projets</div><div class="kpi-value">04</div><div class="kpi-desc">AFCB, Régate, GEYA Week, 4L Trophy</div></div>
+    <div class="kpi"><div class="kpi-label">Responsabilité</div><div class="kpi-value">Trésorier</div><div class="kpi-desc">Association 4L sans freins</div></div>
+  </div>
+</section>
+
+<section class="routes-band">
+  <div class="container">
+    <div class="eyebrow"><span class="eyebrow-line"></span>Les lignes du monde</div>
+    <svg class="routes-svg" viewBox="0 0 1200 170" role="img" aria-label="Lignes aériennes entre New York, Paris, Dubaï et Tokyo">
+      <path d="M70 120 Q320 -10 560 120" fill="none" stroke="#C9A46A" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <path d="M560 120 Q730 20 880 120" fill="none" stroke="#C9A46A" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <path d="M880 120 Q1010 40 1130 120" fill="none" stroke="#C9A46A" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <path d="M70 120 Q600 -60 1130 120" fill="none" stroke="#A9B0BC" stroke-width="0.8" opacity="0.45"/>
+      <g font-family="Inter,sans-serif" fill="#F7F3EC" text-anchor="middle">
+        <circle cx="70" cy="120" r="5" fill="#C9A46A"/><text x="70" y="152" font-size="22" font-weight="600">JFK</text><text x="70" y="168" font-size="11" fill="#A9B0BC">New York</text>
+        <circle cx="560" cy="120" r="5" fill="#C9A46A"/><text x="560" y="152" font-size="22" font-weight="600">CDG</text><text x="560" y="168" font-size="11" fill="#A9B0BC">Paris</text>
+        <circle cx="880" cy="120" r="5" fill="#C9A46A"/><text x="880" y="152" font-size="22" font-weight="600">DXB</text><text x="880" y="168" font-size="11" fill="#A9B0BC">Dubaï</text>
+        <circle cx="1130" cy="120" r="5" fill="#C9A46A"/><text x="1130" y="152" font-size="22" font-weight="600">HND</text><text x="1130" y="168" font-size="11" fill="#A9B0BC">Tokyo</text>
+      </g>
+    </svg>
+    <p class="routes-caption">Le voyage d'affaires comme fil rouge : chaque étape de mon parcours est une destination, chaque expérience me rapproche du monde de l'entreprise.</p>
   </div>
 </section>
 
@@ -126,26 +116,26 @@
 <section class="escales-section">
   <div class="container">
     <div class="section-header text-center fade-in" style="text-align: center;">
-      <div class="eyebrow" style="justify-content: center;"><span class="eyebrow-line"></span>Votre itinéraire</div>
-      <h2 class="section-title">Cinq escales, un voyage</h2>
-      <p class="section-lead" style="margin: 0 auto;">Chaque onglet vous emmène sur une étape différente de mon parcours. Cliquez pour explorer.</p>
+      <div class="eyebrow" style="justify-content: center;"><span class="eyebrow-line"></span>Sommaire</div>
+      <h2 class="section-title">Cinq rubriques, un itinéraire</h2>
+      <p class="section-lead" style="margin: 0 auto;">Chaque onglet ouvre une étape de mon parcours.</p>
     </div>
 
     <div class="escales-tabs fade-in">
-      <button class="escale-tab active" data-target="esc1"><span class="escale-tab-num">01</span><span class="escale-tab-name">À propos</span></button>
-      <button class="escale-tab" data-target="esc2"><span class="escale-tab-num">02</span><span class="escale-tab-name">Parcours</span></button>
-      <button class="escale-tab" data-target="esc3"><span class="escale-tab-num">03</span><span class="escale-tab-name">Compétences</span></button>
-      <button class="escale-tab" data-target="esc4"><span class="escale-tab-num">04</span><span class="escale-tab-name">Pro</span></button>
-      <button class="escale-tab" data-target="esc5"><span class="escale-tab-num">05</span><span class="escale-tab-name">Avenir</span></button>
+      <button class="escale-tab active" data-target="esc1"><span class="escale-tab-num">01</span><span class="escale-tab-name">Profil</span></button>
+      <button class="escale-tab" data-target="esc2"><span class="escale-tab-num">02</span><span class="escale-tab-name">Formation</span></button>
+      <button class="escale-tab" data-target="esc3"><span class="escale-tab-num">03</span><span class="escale-tab-name">Portefeuille</span></button>
+      <button class="escale-tab" data-target="esc4"><span class="escale-tab-num">04</span><span class="escale-tab-name">Expériences</span></button>
+      <button class="escale-tab" data-target="esc5"><span class="escale-tab-num">05</span><span class="escale-tab-name">Vision</span></button>
     </div>
 
     <div class="escale-content active" data-content="esc1">
       <div class="escale-content-grid">
         <div class="escale-content-img"><img src="assets/images/photo2_grece.jpg" alt="Nohlan en voyage en Grèce"></div>
         <div class="escale-content-text">
-          <h3>Qui suis-je vraiment ?</h3>
-          <p>Tennis, musique, voyages, soirées entre amis : bien plus qu'une fiche de présentation. L'escale où vous découvrez la personne derrière l'étudiant, ce qui me passionne et ce qui me fait avancer.</p>
-          <a class="escale-content-link" data-section="qui-suis-je">Explorer cette escale →</a>
+          <h3>L'homme derrière le parcours</h3>
+          <p>Tennis, musique, voyages, soirées entre amis : bien plus qu'une fiche de présentation. La rubrique où vous découvrez la personne derrière l'étudiant, ce qui me passionne et ce qui me fait avancer.</p>
+          <a class="escale-content-link" data-section="qui-suis-je">Ouvrir la rubrique →</a>
         </div>
       </div>
     </div>
@@ -154,9 +144,9 @@
       <div class="escale-content-grid">
         <div class="escale-content-img"><img src="assets/images/photo6_iut.jpg" alt="IUT d'Orléans"></div>
         <div class="escale-content-text">
-          <h3>D'Artenay à l'IUT</h3>
-          <p>Du collège Jean Moulin à Artenay jusqu'à ma deuxième année de BUT GEA en alternance, en passant par le lycée Pothier : le chemin qui m'a mené ici, et pourquoi le BUT GEA m'a paru la bonne destination.</p>
-          <a class="escale-content-link" data-section="parcours">Explorer cette escale →</a>
+          <h3>D'Artenay au parcours GEMA</h3>
+          <p>Du collège Jean Moulin à Artenay jusqu'à ma deuxième année de BUT GEA, parcours GEMA, en alternance : le chemin qui m'a mené ici, et pourquoi le BUT GEA m'a paru la bonne destination.</p>
+          <a class="escale-content-link" data-section="parcours">Ouvrir la rubrique →</a>
         </div>
       </div>
     </div>
@@ -165,9 +155,9 @@
       <div class="escale-content-grid">
         <div class="escale-content-img"><img src="assets/images/photo8_geyaweek.jpg" alt="GEYA Week à l'IUT"></div>
         <div class="escale-content-text">
-          <h3>Les projets qui m'ont fait grandir</h3>
+          <h3>Mon portefeuille de projets</h3>
           <p>Dossier AFCB, Régate, GEYA Week et 4L Trophy : quatre projets menés en équipe depuis mon entrée en BUT GEA. Le dernier est en pleine préparation, avec un départ prévu en février 2027.</p>
-          <a class="escale-content-link" data-section="competences">Explorer cette escale →</a>
+          <a class="escale-content-link" data-section="competences">Ouvrir la rubrique →</a>
         </div>
       </div>
     </div>
@@ -176,9 +166,9 @@
       <div class="escale-content-grid">
         <div class="escale-content-img"><img src="assets/images/photo7_servier.jpg" alt="Nohlan en tenue de salle blanche chez Servier"></div>
         <div class="escale-content-text">
-          <h3>Du stage à l'alternance</h3>
+          <h3>Des Achats à la comptabilité</h3>
           <p>Aujourd'hui apprenti comptable chez BPM Agri Centre, j'ai d'abord passé un mois au Service Achat de Servier Industries. Deux immersions, deux métiers de la gestion, et mon CV à jour.</p>
-          <a class="escale-content-link" data-section="professionnel">Explorer cette escale →</a>
+          <a class="escale-content-link" data-section="professionnel">Ouvrir la rubrique →</a>
         </div>
       </div>
     </div>
@@ -187,13 +177,19 @@
       <div class="escale-content-grid">
         <div class="escale-content-img"><img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson"></div>
         <div class="escale-content-text">
-          <h3>Et la suite ?</h3>
-          <p>Le bilan à mi-parcours : ce que j'emporte de ma première année, mes objectifs pour ce BUT 2 en alternance et le départ du 4L Trophy, en février 2027.</p>
-          <a class="escale-content-link" data-section="conclusion">Explorer cette escale →</a>
+          <h3>Vision</h3>
+          <p>Le bilan à mi-parcours, mes objectifs pour ce BUT 2, mes premiers investissements pour l'avenir et le départ du 4L Trophy, en février 2027.</p>
+          <a class="escale-content-link" data-section="conclusion">Ouvrir la rubrique →</a>
         </div>
       </div>
     </div>
   </div>
+</section>
+
+<section class="editorial-strip">
+  <figure><img src="https://images.unsplash.com/photo-1574202141112-c3a90e1a3ce2?auto=format&fit=crop&w=900&q=70" alt="Voyageur d'affaires avec sa valise dans un aéroport" loading="lazy"><figcaption><span>Nº 01</span>Mobilité</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1637627201100-b5e4ea3afe5f?auto=format&fit=crop&w=900&q=70" alt="Stylo et montre posés sur un porte-documents en cuir" loading="lazy"><figcaption><span>Nº 02</span>Rigueur</figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1783361522138-fa68db7a3908?auto=format&fit=crop&w=900&q=70" alt="Gratte-ciel de New York la nuit" loading="lazy"><figcaption><span>Nº 03</span>Ambition</figcaption></figure>
 </section>
 
 </div>
@@ -203,20 +199,19 @@
      ============================================ -->
 <div class="spa-page" data-page="qui-suis-je">
 
-<header class="page-header">
-  <div class="stars" data-count="60"></div>
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1660557989695-14fac79c086d?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 01 · À propos</div>
+      <div class="escale-number">Nº 01 · Profil</div>
       <h1 class="page-title">
-        <span class="normal">Première escale</span>
-        Qui suis-je ?
+        <span class="normal">L'homme derrière le parcours</span>
+        Profil
       </h1>
-      <p class="page-subtitle">Bienvenue dans la première étape de ce voyage. L'occasion de me présenter, de partager mes passions et de vous laisser entrer dans mon univers.</p>
+      <p class="page-subtitle">Mes passions, mes valeurs et ma façon de travailler : ce qui me fait avancer, en cours comme en entreprise.</p>
       <div class="page-header-meta">
-        <span>Porte B12</span>
-        <span>Durée · 10 min</span>
-        <span>Ambiance · Détente</span>
+        <span>Nº 01</span>
+        <span>Lecture · 10 min</span>
+        <span>Orléans · France</span>
       </div>
     </div>
   </div>
@@ -228,9 +223,9 @@
     <div class="about-grid">
       <div class="about-text fade-in">
         <div class="eyebrow"><span class="eyebrow-line"></span>Présentation</div>
-        <h2>Un voyageur, avant tout.</h2>
+        <h2>Curieux, ambitieux, toujours en mouvement.</h2>
         <p>
-          J'ai choisi le thème du voyage pour ce portfolio parce qu'il me ressemble. J'aime explorer le monde, rencontrer des gens d'horizons différents, apprendre de chaque endroit et de chaque échange. Pour moi, chaque étape compte et nous façonne.
+          J'ai choisi le voyage d'affaires comme fil rouge de ce portfolio, parce qu'il me ressemble : explorer, rencontrer des gens d'horizons différents, apprendre de chaque endroit et de chaque échange. Chaque étape de mon parcours est une destination, et chacune me rapproche du monde de l'entreprise.
         </p>
         <div class="quote">
           « La vie est un voyage. Chaque escale nous construit, chaque rencontre nous transforme. »
@@ -258,8 +253,8 @@
         <div class="about-image-tag">Grèce · 2024</div>
       </div>
       <div class="voyageur-text fade-in delay-1">
-        <div class="eyebrow"><span class="eyebrow-line"></span>Mes voyages</div>
-        <h2>Belgique, Grèce, Croatie, Italie, Espagne…</h2>
+        <div class="eyebrow"><span class="eyebrow-line"></span>Ouverture internationale</div>
+        <h2>Ouvert sur le monde.</h2>
         <p>
           J'ai déjà eu la chance de découvrir plusieurs pays d'Europe. Chacun m'a apporté quelque chose : la richesse historique de la Grèce, l'ambiance vibrante de l'Italie, les paysages incroyables de la Croatie, et la chaleur humaine de l'Espagne.
         </p>
@@ -320,6 +315,14 @@
         <div class="interest-name">Vie sociale</div>
         <p>Concerts, soirées entre amis, sorties : j'ai besoin de partager des moments forts avec les gens qui comptent.</p>
       </div>
+
+      <div class="interest-card fade-in delay-5">
+        <div class="interest-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <div class="interest-name">Finance</div>
+        <p>Marchés, entreprises, épargne : j'ai commencé à investir avec un PEA et un compte-titres pour préparer l'avenir.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -329,7 +332,7 @@
   <div class="container">
     <div class="section-header fade-in">
       <div class="eyebrow"><span class="eyebrow-line"></span>Mes valeurs</div>
-      <h2 class="section-title">Cinq repères pour mon voyage</h2>
+      <h2 class="section-title">Cinq repères, partout où je vais</h2>
       <p class="section-lead">Ce qui guide mes choix, mes relations et ma façon d'aborder la vie.</p>
     </div>
 
@@ -475,13 +478,13 @@
 <section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="stars" data-count="40"></div>
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Embarquement pour le BUT GEA</h2>
+    <div class="eyebrow" style="justify-content: center;">Rubrique suivante</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Cap sur la formation</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
-      Maintenant que vous savez qui je suis, partons découvrir le chemin qui m'a mené à l'IUT d'Orléans, puis en alternance.
+      Maintenant que vous savez qui je suis, voyons le chemin qui m'a mené au BUT GEA, au parcours GEMA et à l'alternance.
     </p>
     <a href="#parcours" data-section="parcours" class="btn btn-primary">
-      Continuer le vol
+      Voir ma formation
       <span class="btn-arrow">→</span>
     </a>
   </div>
@@ -495,20 +498,19 @@
      ============================================ -->
 <div class="spa-page" data-page="parcours">
 
-<header class="page-header">
-  <div class="stars" data-count="60"></div>
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1694029368018-64c6e8e68ed0?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 02 · Parcours</div>
+      <div class="escale-number">Nº 02 · Formation</div>
       <h1 class="page-title">
-        <span class="normal">Deuxième escale</span>
-        Destination BUT GEA
+        <span class="normal">D'Artenay au parcours GEMA</span>
+        Formation
       </h1>
-      <p class="page-subtitle">D'Artenay à l'IUT d'Orléans, en passant par le lycée Pothier, jusqu'à ma deuxième année en alternance. Une trajectoire construite étape par étape.</p>
+      <p class="page-subtitle">Du lycée Pothier au BUT GEA de l'IUT d'Orléans, aujourd'hui en deuxième année, parcours GEMA, et en alternance. Une trajectoire construite étape par étape.</p>
       <div class="page-header-meta">
-        <span>Porte C03</span>
-        <span>Durée · 8 min</span>
-        <span>Direction · BUT 2 en alternance</span>
+        <span>Nº 02</span>
+        <span>Lecture · 8 min</span>
+        <span>Cap · gestion, management, entrepreneuriat</span>
       </div>
     </div>
   </div>
@@ -528,8 +530,12 @@
           L'IUT d'Orléans, c'était aussi un choix de proximité : étudier près de chez moi, dans un environnement universitaire reconnu. Et l'ambiance y est excellente, avec une promo vraiment soudée.
         </p>
         <p style="color: var(--text-muted); line-height: 1.8;">
-          Depuis la rentrée 2026, je suis en <strong>deuxième année, en alternance</strong> : apprenti comptable chez <strong>BPM Agri Centre</strong>, je mets en pratique chaque semaine ce que j'apprends en cours. Parcours suivi en BUT 2 : <span class="todo">à compléter</span>.
+          Depuis la rentrée 2026, je suis en <strong>deuxième année, en alternance</strong> : apprenti comptable chez <strong>BPM Agri Centre</strong>, je mets en pratique chaque semaine ce que j'apprends en cours. J'ai choisi le parcours <strong>GEMA</strong> : gestion, entrepreneuriat et management d'activités.
         </p>
+        <div class="gema-card">
+          <div class="gema-label">Pourquoi GEMA</div>
+          <p>Ce parcours relie tout ce qui m'intéresse : le commerce, le management, la gestion et l'envie d'entreprendre. L'alternance en comptabilité m'apprend à lire les chiffres d'une entreprise ; GEMA m'apprend à piloter une activité. Les deux se complètent.</p>
+        </div>
       </div>
       <div class="parcours-image fade-in delay-1">
         <img src="assets/images/photo6_iut.jpg" alt="IUT d'Orléans">
@@ -634,10 +640,11 @@
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <div class="timeline-period">2026 — 2027 · En cours</div>
-          <h3 class="timeline-title">BUT 2 en alternance</h3>
-          <p class="timeline-desc">Deuxième année de BUT GEA, en alternance comme <strong>apprenti comptable chez BPM Agri Centre</strong>. Rythme de l'alternance : <span class="todo">à compléter</span></p>
+          <h3 class="timeline-title">BUT 2 · parcours GEMA, en alternance</h3>
+          <p class="timeline-desc">Deuxième année de BUT GEA, parcours gestion, entrepreneuriat et management d'activités, en alternance comme <strong>apprenti comptable chez BPM Agri Centre</strong>. Rythme de l'alternance : <span class="todo">à compléter</span></p>
           <div class="timeline-tags">
             <span class="tag">BUT 2</span>
+            <span class="tag">GEMA</span>
             <span class="tag">Alternance</span>
             <span class="tag">Comptabilité</span>
           </div>
@@ -664,8 +671,8 @@
 <section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="stars" data-count="40"></div>
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Direction mes projets</h2>
+    <div class="eyebrow" style="justify-content: center;">Rubrique suivante</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Direction le portefeuille</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Les projets qui m'ont fait grandir depuis mon entrée en BUT GEA, dont un raid solidaire en préparation.
     </p>
@@ -684,19 +691,18 @@
      ============================================ -->
 <div class="spa-page" data-page="competences">
 
-<header class="page-header">
-  <div class="stars" data-count="60"></div>
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1779700210487-a01758a3c55a?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 03 · Compétences</div>
+      <div class="escale-number">Nº 03 · Portefeuille</div>
       <h1 class="page-title">
-        <span class="normal">Troisième escale</span>
-        Mes projets phares
+        <span class="normal">Quatre projets, quatre investissements</span>
+        Portefeuille
       </h1>
       <p class="page-subtitle">Quatre projets menés depuis mon entrée en BUT GEA : un dossier de management, la Régate, la GEYA Week et le 4L Trophy, actuellement en préparation. Chacun m'a appris quelque chose de différent.</p>
       <div class="page-header-meta">
-        <span>Porte D07</span>
-        <span>Durée · 15 min</span>
+        <span>Nº 03</span>
+        <span>Lecture · 15 min</span>
         <span>4 projets</span>
       </div>
     </div>
@@ -1076,13 +1082,13 @@
 <section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="stars" data-count="40"></div>
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine destination</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Cap sur le monde pro</h2>
+    <div class="eyebrow" style="justify-content: center;">Rubrique suivante</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Cap sur l'entreprise</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Mon alternance chez BPM Agri Centre, mon CV et mon stage chez Servier Industries.
     </p>
     <a href="#professionnel" data-section="professionnel" class="btn btn-primary">
-      Voir l'expérience pro
+      Voir mes expériences
       <span class="btn-arrow">→</span>
     </a>
   </div>
@@ -1096,19 +1102,18 @@
      ============================================ -->
 <div class="spa-page" data-page="professionnel">
 
-<header class="page-header">
-  <div class="stars" data-count="60"></div>
+<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1783361522138-fa68db7a3908?auto=format&fit=crop&w=1920&q=70');">
   <div class="container">
     <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 04 · Professionnel</div>
+      <div class="escale-number">Nº 04 · Expériences</div>
       <h1 class="page-title">
-        <span class="normal">Quatrième escale</span>
-        Le monde pro
+        <span class="normal">Des Achats à la comptabilité</span>
+        Expériences
       </h1>
       <p class="page-subtitle">De mon stage au Service Achat de Servier Industries à mon alternance d'apprenti comptable chez BPM Agri Centre : deux immersions, deux métiers de la gestion.</p>
       <div class="page-header-meta">
-        <span>Porte E15</span>
-        <span>Durée · 15 min</span>
+        <span>Nº 04</span>
+        <span>Lecture · 15 min</span>
         <span>BPM Agri Centre · Servier Industries</span>
       </div>
     </div>
@@ -1185,7 +1190,7 @@
       <div class="cv-header">
         <div>
           <div class="cv-name">Nohlan Busson</div>
-          <div class="cv-role">Étudiant en BUT GEA (2ᵉ année) · Apprenti comptable</div>
+          <div class="cv-role">BUT GEA (2ᵉ année) · Parcours GEMA · Apprenti comptable</div>
         </div>
         <div class="cv-contact">
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Gidy (45), Loiret</span>
@@ -1200,8 +1205,8 @@
           <h4>Formations</h4>
           <div class="cv-item">
             <div class="cv-item-period">2026 — 2027</div>
-            <div class="cv-item-title">BUT GEA · 2ᵉ année en alternance</div>
-            <div class="cv-item-desc">IUT d'Orléans · Université d'Orléans. Parcours : <span class="todo">à compléter</span></div>
+            <div class="cv-item-title">BUT GEA · 2ᵉ année, parcours GEMA</div>
+            <div class="cv-item-desc">IUT d'Orléans. Parcours GEMA : gestion, entrepreneuriat et management d'activités.</div>
           </div>
           <div class="cv-item">
             <div class="cv-item-period">2025 — 2026</div>
@@ -1486,13 +1491,13 @@
 <section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="stars" data-count="40"></div>
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Dernière escale</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Et la suite ?</h2>
+    <div class="eyebrow" style="justify-content: center;">Dernière rubrique</div>
+    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Vision</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
-      Le bilan à mi-parcours, mes objectifs pour cette année et la suite du voyage.
+      Le bilan à mi-parcours, mes objectifs, mes premiers investissements et la suite.
     </p>
     <a href="#conclusion" data-section="conclusion" class="btn btn-primary">
-      Voir l'avenir
+      Voir ma vision
       <span class="btn-arrow">→</span>
     </a>
   </div>
@@ -1507,19 +1512,19 @@
 <div class="spa-page" data-page="conclusion">
 
 <!-- HERO CONCLUSION -->
-<section class="conclusion-hero">
+<section class="conclusion-hero has-photo" style="--bg: url('https://images.unsplash.com/photo-1542776488-a3bbacfcdccd?auto=format&fit=crop&w=1920&q=70');">
   <div class="stars" data-count="80"></div>
   <div class="container">
     <div class="conclusion-content fade-in visible">
-      <div class="escale-number">Escale 05 · Avenir</div>
+      <div class="escale-number">Nº 05 · Vision</div>
       <h1 class="conclusion-title">
-        Le voyage<br><span class="accent">continue.</span>
+        La suite<br><span class="accent">se construit.</span>
       </h1>
       <p class="conclusion-quote">
         « Ce voyage ne représente pas une arrivée, mais le début d'une autre aventure. »
       </p>
       <p style="color: rgba(245, 240, 230, 0.78); line-height: 1.75; max-width: 600px; margin: 0 auto;">
-        Une première année de BUT GEA, un stage qui m'a marqué, une alternance en comptabilité et un raid solidaire en préparation. Voici le bilan à mi-parcours, et la suite du voyage.
+        Une première année de BUT GEA, un stage aux Achats, une alternance en comptabilité, un raid solidaire en préparation et mes premiers investissements. Voici le bilan à mi-parcours, et le cap que je me fixe.
       </p>
     </div>
   </div>
@@ -1586,7 +1591,7 @@
           Depuis la rentrée 2026, j'alterne entre l'IUT d'Orléans et <strong style="color: var(--gold);">BPM Agri Centre</strong>, où je suis apprenti comptable. En parallèle, je prépare avec mon équipage le départ du <strong style="color: var(--gold);">4L Trophy, en février 2027</strong>.
         </p>
         <p style="margin-top: 1rem;">
-          Ce que j'apporte : de l'énergie, le sens du contact, de l'adaptabilité et l'envie d'apprendre vite. Après le BUT : <span class="todo">projet à compléter</span>
+          Ce que j'apporte : de l'énergie, le sens du contact, de l'adaptabilité et l'envie d'apprendre vite. Mon cap : le commerce, le management et, à terme, l'entrepreneuriat. Projet précis après le BUT : <span class="todo">à compléter</span>
         </p>
       </div>
     </div>
@@ -1620,6 +1625,33 @@
 </section>
 
 <!-- ANIMATION DÉCOLLAGE & CONCLUSION FINALE -->
+<!-- INVESTIR POUR L'AVENIR -->
+<section class="section invest-section">
+  <div class="container invest-grid">
+    <figure class="invest-image fade-in">
+      <img src="https://images.unsplash.com/photo-1560221328-12fe60f83ab8?auto=format&fit=crop&w=1200&q=70" alt="Écran affichant des courbes de marchés financiers" loading="lazy">
+    </figure>
+    <div class="invest-text fade-in delay-1">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Finances personnelles</div>
+      <h2 class="section-title">Investir tôt, pour l'avenir</h2>
+      <p class="section-lead">La gestion ne s'arrête pas aux cours. J'ai commencé à investir pour me constituer moi-même une épargne, avec une vision de long terme.</p>
+      <div class="invest-cards">
+        <div class="invest-card">
+          <div class="invest-card-code">PEA</div>
+          <h3>Plan d'épargne en actions</h3>
+          <p>Une enveloppe pensée pour le long terme, investie en actions européennes, avec une fiscalité plus avantageuse après cinq ans.</p>
+        </div>
+        <div class="invest-card">
+          <div class="invest-card-code">CTO</div>
+          <h3>Compte-titres ordinaire</h3>
+          <p>Plus souple : il donne accès à tous les marchés, y compris hors d'Europe, sans plafond de versement.</p>
+        </div>
+      </div>
+      <p class="invest-note">Investir régulièrement, petit à petit, et garder le cap : une façon concrète d'appliquer ce que j'apprends en gestion et de prendre en main mon avenir financier.</p>
+    </div>
+  </div>
+</section>
+
 <section class="conclusion-final">
   <div class="stars" data-count="60"></div>
   <div class="container">
@@ -1674,7 +1706,7 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom">
-      <span>© 2026 Nohlan Busson · Portfolio BUT GEA · Version de travail</span>
+      <span>© 2026 Nohlan Busson · Portfolio BUT GEA, parcours GEMA · Version de travail · Photos d'ambiance : Unsplash</span>
     </div>
   </div>
 </footer>
