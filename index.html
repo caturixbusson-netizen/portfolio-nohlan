@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio — Nohlan Busson · BUT GEA</title>
-<meta name="claude:search" content="Portfolio étudiant de BUT GEA, parcours GEMA, dans un univers d'été méditerranéen et de voyage : bleu océan, soleil, terracotta et sable. Rubriques embarquement, itinéraire, projets, escales pro et horizons, photos en arche, chiffres clés et projets.">
+<title>Nohlan Busson · Portfolio · Futur acheteur international</title>
+<meta name="claude:search" content="Portfolio étudiant de BUT GEA, parcours GEMA, construit comme un itinéraire de commerce mondial vers le métier d'acheteur international : bleu pétrole, orange conteneur, jaune signalisation, typographie industrielle IBM Plex, photos de grands ports (Orléans, Hambourg, Rotterdam, Singapour, Shanghai, New York, Dubaï).">
 <meta name="description" content="Portfolio interactif de Nohlan Busson, étudiant en BUT GEA (2e année) à l'IUT d'Orléans, alternant comptable chez BPM Agri Centre.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23F6C744'/%3E%3Cstop offset='.65' stop-color='%23F2862E'/%3E%3Cstop offset='1' stop-color='%23C4532F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='15' fill='url(%23g)'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230F4C5C'/%3E%3Crect x='7' y='10' width='18' height='12' fill='%23E85D2C'/%3E%3Cpath d='M11 10v12M15 10v12M19 10v12' stroke='%230F4C5C' stroke-width='1.4'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -16,16 +16,16 @@
 <nav class="navbar">
   <div class="nav-container">
     <a href="#accueil" data-section="accueil" class="nav-brand">
-      <span class="nav-brand-icon sun-logo" aria-hidden="true"></span>
-      <span class="nav-brand-text"><span class="nav-brand-name">Nohlan Busson</span><span class="nav-brand-sub">BUT GEA · Parcours GEMA</span></span>
+      <span class="nav-brand-icon crate-logo" aria-hidden="true"></span>
+      <span class="nav-brand-text"><span class="nav-brand-name">Nohlan Busson</span><span class="nav-brand-sub">BUT GEA · Futur acheteur international</span></span>
     </a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#accueil" data-section="accueil" class="nav-link" data-gate="A01"><span>Accueil</span></a></li>
-      <li><a href="#qui-suis-je" data-section="qui-suis-je" class="nav-link" data-gate="B12"><span>Embarquement</span></a></li>
-      <li><a href="#parcours" data-section="parcours" class="nav-link" data-gate="C03"><span>Itinéraire</span></a></li>
-      <li><a href="#competences" data-section="competences" class="nav-link" data-gate="D07"><span>Projets</span></a></li>
-      <li><a href="#professionnel" data-section="professionnel" class="nav-link" data-gate="E15"><span>Escales pro</span></a></li>
-      <li><a href="#conclusion" data-section="conclusion" class="nav-link" data-gate="F22"><span>Horizons</span></a></li>
+      <li><a href="#accueil" data-section="accueil" class="nav-link" data-gate="HOME"><span>Accueil</span></a></li>
+      <li><a href="#qui-suis-je" data-section="qui-suis-je" class="nav-link" data-gate="ORL"><span>Profil</span></a></li>
+      <li><a href="#parcours" data-section="parcours" class="nav-link" data-gate="HAM"><span>Formation</span></a></li>
+      <li><a href="#competences" data-section="competences" class="nav-link" data-gate="RTM"><span>Projets</span></a></li>
+      <li><a href="#professionnel" data-section="professionnel" class="nav-link" data-gate="SIN"><span>Expériences</span></a></li>
+      <li><a href="#conclusion" data-section="conclusion" class="nav-link" data-gate="SHA"><span>Horizons</span></a></li>
     </ul>
     <div class="nav-status"><span class="status-dot"></span><span data-time>10:24</span></div>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
@@ -42,64 +42,65 @@
 <div class="spa-page active" data-page="accueil">
 
 <!-- HERO -->
-<section class="hero hero-v2 hero-summer">
-  <div class="container hero-v2-grid">
+<section class="hero trade-hero" style="--bg:url('https://images.unsplash.com/photo-1597334948330-38795f25d05d?auto=format&fit=crop&w=1920&q=72')">
+  <div class="container trade-hero-grid">
     <div class="hero-text fade-in visible">
-      <div class="hero-pill">BUT GEA · parcours GEMA · 2026-2027</div>
-      <h1 class="hero-title">Cap sur de<br>nouveaux <span class="accent">horizons.</span></h1>
+      <div class="hero-pill mono">BUT GEA · GEMA · 2026-2027 · Orléans, France</div>
+      <h1 class="hero-title">Acheter juste,<br><span class="accent">partout dans le monde.</span></h1>
       <p class="hero-intro">
-        Je m'appelle <strong>Nohlan Busson</strong>. Étudiant en deuxième année de BUT GEA à l'IUT d'Orléans, parcours <strong>GEMA</strong> (gestion, entrepreneuriat et management d'activités), je suis apprenti comptable chez BPM Agri Centre. Chaque étape de mon parcours ouvre une nouvelle destination, avec un cap : le commerce, le management et, à terme, entreprendre.
+        Je m'appelle <strong>Nohlan Busson</strong>. Étudiant en deuxième année de BUT GEA à l'IUT d'Orléans, parcours <strong>GEMA</strong>, je suis apprenti comptable chez BPM Agri Centre. Mon objectif : devenir <strong>acheteur dans une entreprise internationale</strong>. Ce portfolio suit mon itinéraire, escale par escale.
       </p>
       <div class="hero-actions">
-        <a href="#qui-suis-je" data-section="qui-suis-je" class="btn btn-primary">Embarquer <span class="btn-arrow">→</span></a>
-        <a href="#competences" data-section="competences" class="btn btn-ghost">Voir mes projets</a>
+        <a href="#qui-suis-je" data-section="qui-suis-je" class="btn btn-primary">Commencer l'itinéraire <span class="btn-arrow">→</span></a>
+        <a href="#professionnel" data-section="professionnel" class="btn btn-ghost">Mes expériences</a>
       </div>
-      <div class="hero-meta">
-        <span>Orléans · France</span>
-        <span>BUT GEA · GEMA</span>
-        <span>Apprenti comptable</span>
-      </div>
+      <div class="hero-terms"><span>Appels d'offres</span><span>Sourcing</span><span>Négociation</span><span>Coûts</span><span>Incoterms</span><span>Import · Export</span></div>
     </div>
-    <figure class="hero-arch fade-in visible">
-      <div class="sun-disc" aria-hidden="true"></div>
-      <img src="assets/images/photo2_grece.jpg" alt="Nohlan face à la mer, en Grèce">
-      <figcaption>
-        <div><span>Escale actuelle</span><strong>BPM Agri Centre</strong></div>
-        <div class="fc-sep"></div>
-        <div><span>Prochain départ</span><strong class="fc-blue">RAK · 02·27</strong></div>
+    <figure class="crate fade-in visible">
+      <img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson">
+      <figcaption class="ship-tag">
+        <div class="ship-tag-row"><span>Origine</span><strong>Orléans · FR</strong></div>
+        <div class="ship-tag-row"><span>Formation</span><strong>BUT GEA · GEMA</strong></div>
+        <div class="ship-tag-row"><span>Escale actuelle</span><strong>BPM Agri Centre</strong></div>
+        <div class="ship-tag-row dest"><span>Destination</span><strong>Achats internationaux</strong></div>
       </figcaption>
     </figure>
   </div>
 </section>
 
-<div class="route-band" aria-label="Les étapes de mon parcours">
-  <div class="route-track"><span>Orléans · 47°54′ N</span><i>—</i><span>Gidy · Achats</span><i>—</i><span>Mer · Comptabilité</span><i>—</i><span>Marrakech · 4L 2027</span><i>—</i><span>Cap · entreprendre</span><i>—</i><span aria-hidden="true">Orléans · 47°54′ N</span><i>—</i><span aria-hidden="true">Gidy · Achats</span><i>—</i><span aria-hidden="true">Mer · Comptabilité</span><i>—</i><span aria-hidden="true">Marrakech · 4L 2027</span><i>—</i><span aria-hidden="true">Cap · entreprendre</span><i>—</i></div>
+<div class="ports" aria-label="Grands ports du commerce mondial">
+  <div class="ports-track"><span>Shanghai <b>CNSHA</b></span><span>Singapour <b>SGSIN</b></span><span>Rotterdam <b>NLRTM</b></span><span>Dubaï <b>AEJEA</b></span><span>New York <b>USNYC</b></span><span>Hambourg <b>DEHAM</b></span><span>Shenzhen <b>CNSZX</b></span><span>Los Angeles <b>USLAX</b></span><span aria-hidden="true">Shanghai <b>CNSHA</b></span><span aria-hidden="true">Singapour <b>SGSIN</b></span><span aria-hidden="true">Rotterdam <b>NLRTM</b></span><span aria-hidden="true">Dubaï <b>AEJEA</b></span><span aria-hidden="true">New York <b>USNYC</b></span><span aria-hidden="true">Hambourg <b>DEHAM</b></span><span aria-hidden="true">Shenzhen <b>CNSZX</b></span><span aria-hidden="true">Los Angeles <b>USLAX</b></span></div>
 </div>
 
 <section class="kpi-band">
   <div class="container kpi-grid">
-    <div class="kpi kpi-ocean"><div class="kpi-label">Formation</div><div class="kpi-value">GEMA</div><div class="kpi-desc">Gestion, entrepreneuriat et management d'activités</div></div>
-    <div class="kpi kpi-sand"><div class="kpi-label">Entreprises</div><div class="kpi-value" data-count-to="2" data-pad="2">02</div><div class="kpi-desc">Servier Industries, BPM Agri Centre</div></div>
-    <div class="kpi kpi-sun"><div class="kpi-label">Projets</div><div class="kpi-value" data-count-to="4" data-pad="2">04</div><div class="kpi-desc">AFCB, Régate, GEYA Week, 4L Trophy</div></div>
-    <div class="kpi kpi-turq"><div class="kpi-label">Responsabilité</div><div class="kpi-value">Trésorier</div><div class="kpi-desc">Association 4L sans freins</div></div>
+    <div class="kpi"><div class="kpi-label mono">Formation</div><div class="kpi-value">GEMA</div><div class="kpi-desc">Gestion, entrepreneuriat et management d'activités</div></div>
+    <div class="kpi"><div class="kpi-label mono">Entreprises</div><div class="kpi-value" data-count-to="2" data-pad="2">02</div><div class="kpi-desc">Servier Industries (achats), BPM Agri Centre (comptabilité)</div></div>
+    <div class="kpi"><div class="kpi-label mono">Projets</div><div class="kpi-value" data-count-to="4" data-pad="2">04</div><div class="kpi-desc">AFCB, Régate, GEYA Week, 4L Trophy</div></div>
+    <div class="kpi kpi-accent"><div class="kpi-label mono">Responsabilité</div><div class="kpi-value">Trésorier</div><div class="kpi-desc">Association 4L sans freins</div></div>
   </div>
 </section>
 
-<div class="marquee-structures" aria-label="Structures de mon parcours">
-  <div class="marquee-track">
-    <span>IUT d'Orléans</span><i>◆</i><span>Servier Industries</span><i>◆</i><span>BPM Agri Centre</span><i>◆</i><span>4L sans freins</span><i>◆</i><span>Université d'Orléans</span><i>◆</i>
-    <span aria-hidden="true">IUT d'Orléans</span><i aria-hidden="true">◆</i><span aria-hidden="true">Servier Industries</span><i aria-hidden="true">◆</i><span aria-hidden="true">BPM Agri Centre</span><i aria-hidden="true">◆</i><span aria-hidden="true">4L sans freins</span><i aria-hidden="true">◆</i><span aria-hidden="true">Université d'Orléans</span><i aria-hidden="true">◆</i>
+<section class="why-buy">
+  <div class="container why-grid">
+    <figure class="why-photo fade-in"><img src="assets/images/photo7_servier.jpg" alt="Nohlan en tenue de salle blanche chez Servier Industries" loading="lazy"><figcaption class="mono">Servier Industries · Gidy · 2026</figcaption></figure>
+    <div class="why-text fade-in delay-1">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Pourquoi les achats</div>
+      <h2 class="section-title">Un métier découvert sur le terrain.</h2>
+      <p>Pendant mon stage au Service Achat de <strong>Servier Industries</strong>, j'ai vu comment se prépare un appel d'offres, comment on prospecte des fournisseurs et comment on les évalue. Ce métier réunit tout ce qui m'attire : le commerce, la négociation et l'analyse des coûts.</p>
+      <p>Mon alternance en comptabilité chez <strong>BPM Agri Centre</strong> complète ce socle : un bon acheteur sait lire une facture, suivre des frais et mesurer l'impact d'un achat sur les comptes. Mon parcours GEMA m'apporte la gestion et le management.</p>
+    </div>
   </div>
-</div>
+</section>
 
 <section class="mission-band">
   <div class="container">
-    <div class="eyebrow"><span class="eyebrow-line"></span>Ma ligne directrice</div>
-    <h2 class="mission-title">Comprendre les chiffres, piloter une activité, convaincre.</h2>
+    <div class="eyebrow"><span class="eyebrow-line"></span>Mes atouts de futur acheteur</div>
+    <h2 class="mission-title">Comprendre les coûts, négocier, coordonner.</h2>
     <div class="pillars">
-      <div class="pillar"><div class="pillar-num">01</div><h3>Gestion &amp; finance</h3><p>La comptabilité au quotidien chez BPM Agri Centre, la trésorerie d'une association et mes premiers investissements personnels.</p></div>
-      <div class="pillar"><div class="pillar-num">02</div><h3>Commerce &amp; négociation</h3><p>Les achats chez Servier Industries : appels d'offres, fournisseurs, négociation. Et la recherche de sponsors pour le 4L Trophy.</p></div>
-      <div class="pillar"><div class="pillar-num">03</div><h3>Management &amp; entrepreneuriat</h3><p>Le parcours GEMA, les projets menés en équipe et l'envie, à terme, de diriger mes propres projets.</p></div>
+      <div class="pillar"><div class="pillar-num mono">01 · Coûts</div><h3>Gestion &amp; finance</h3><p>La comptabilité au quotidien chez BPM Agri Centre, la trésorerie d'une association et mes premiers investissements personnels.</p></div>
+      <div class="pillar"><div class="pillar-num mono">02 · Fournisseurs</div><h3>Achats &amp; négociation</h3><p>Les achats chez Servier Industries : appels d'offres, prospection de fournisseurs, négociation. Et la recherche de sponsors pour le 4L Trophy.</p></div>
+      <div class="pillar"><div class="pillar-num mono">03 · Projets</div><h3>Organisation &amp; management</h3><p>Le parcours GEMA et quatre projets menés en équipe, du budget à la coordination.</p></div>
     </div>
   </div>
 </section>
@@ -107,83 +108,76 @@
 <!-- 5 ESCALES -->
 <section class="escales-section">
   <div class="container">
-    <div class="section-header text-center fade-in" style="text-align: center;">
-      <div class="eyebrow" style="justify-content: center;"><span class="eyebrow-line"></span>Sommaire</div>
-      <h2 class="section-title">Cinq escales, un itinéraire</h2>
-      <p class="section-lead" style="margin: 0 auto;">Chaque onglet ouvre une étape de mon parcours. Choisissez votre destination.</p>
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>L'itinéraire</div>
+      <h2 class="section-title">Cinq escales, d'Orléans à Shanghai</h2>
+      <p class="section-lead">Chaque partie de mon portfolio est associée à une grande place du commerce, choisie pour ce qu'elle représente. Ce sont des repères, pas des lieux où j'ai déjà travaillé.</p>
     </div>
-
+    <ol class="route-line" aria-hidden="true"><li>ORL</li><li>HAM</li><li>RTM</li><li>SIN</li><li>SHA</li></ol>
     <div class="escales-tabs fade-in">
-      <button class="escale-tab active" data-target="esc1"><span class="escale-tab-num">01</span><span class="escale-tab-name">Embarquement</span></button>
-      <button class="escale-tab" data-target="esc2"><span class="escale-tab-num">02</span><span class="escale-tab-name">Itinéraire</span></button>
-      <button class="escale-tab" data-target="esc3"><span class="escale-tab-num">03</span><span class="escale-tab-name">Projets</span></button>
-      <button class="escale-tab" data-target="esc4"><span class="escale-tab-num">04</span><span class="escale-tab-name">Escales pro</span></button>
-      <button class="escale-tab" data-target="esc5"><span class="escale-tab-num">05</span><span class="escale-tab-name">Horizons</span></button>
+      <button class="escale-tab active" data-target="esc1"><span class="escale-tab-num">01 · FRORL</span><span class="escale-tab-name">Profil</span></button>
+      <button class="escale-tab" data-target="esc2"><span class="escale-tab-num">02 · DEHAM</span><span class="escale-tab-name">Formation</span></button>
+      <button class="escale-tab" data-target="esc3"><span class="escale-tab-num">03 · NLRTM</span><span class="escale-tab-name">Projets</span></button>
+      <button class="escale-tab" data-target="esc4"><span class="escale-tab-num">04 · SGSIN</span><span class="escale-tab-name">Expériences</span></button>
+      <button class="escale-tab" data-target="esc5"><span class="escale-tab-num">05 · CNSHA</span><span class="escale-tab-name">Horizons</span></button>
     </div>
 
     <div class="escale-content active" data-content="esc1">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="assets/images/photo3_portrait.jpg" alt="Portrait de Nohlan Busson"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1628069223138-f7ced2f1e1c7?auto=format&fit=crop&w=1100&q=72" alt="Orléans" loading="lazy"><span class="ship-tag-mini">Orléans · FRORL</span></div>
         <div class="escale-content-text">
-          <h3>L'homme derrière le parcours</h3>
-          <p>Tennis, musique, sport, finance : bien plus qu'une fiche de présentation. L'escale où vous découvrez la personne derrière l'étudiant, ce qui me passionne et ce qui me fait avancer.</p>
-          <a class="escale-content-link" data-section="qui-suis-je">Découvrir cette escale →</a>
+          <div class="escale-kicker">Escale 01 · Profil</div>
+          <h3>Port d'attache : Orléans</h3>
+          <p>Tennis, musique, sport, finance : la personne derrière l'étudiant, ce qui me passionne et ce qui me fait avancer. Tout part d'ici, d'Orléans.</p>
+          <a class="escale-content-link" data-section="qui-suis-je">Faire escale →</a>
         </div>
       </div>
     </div>
-
     <div class="escale-content" data-content="esc2">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="assets/images/photo6_iut.jpg" alt="IUT d'Orléans"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1592517207964-dfdf8ad96016?auto=format&fit=crop&w=1100&q=72" alt="Hambourg" loading="lazy"><span class="ship-tag-mini">Hambourg · DEHAM</span></div>
         <div class="escale-content-text">
-          <h3>D'Artenay au parcours GEMA</h3>
-          <p>Du collège Jean Moulin à Artenay jusqu'à ma deuxième année de BUT GEA, parcours GEMA, en alternance : le chemin qui m'a mené ici, et pourquoi le BUT GEA m'a paru la bonne destination.</p>
-          <a class="escale-content-link" data-section="parcours">Découvrir cette escale →</a>
+          <div class="escale-kicker">Escale 02 · Formation</div>
+          <h3>Apprendre le métier, comme à Hambourg</h3>
+          <p>Hambourg est née du commerce : une ville marchande qui a appris à échanger avec le monde entier. Mon parcours, du collège d'Artenay au BUT GEA parcours GEMA en alternance, est ma propre école du commerce.</p>
+          <a class="escale-content-link" data-section="parcours">Faire escale →</a>
         </div>
       </div>
     </div>
-
     <div class="escale-content" data-content="esc3">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="assets/images/photo8_geyaweek.jpg" alt="GEYA Week à l'IUT"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1725100610073-1afdbbd89430?auto=format&fit=crop&w=1100&q=72" alt="Rotterdam" loading="lazy"><span class="ship-tag-mini">Rotterdam · NLRTM</span></div>
         <div class="escale-content-text">
-          <h3>Quatre projets, quatre aventures</h3>
-          <p>Dossier AFCB, Régate, GEYA Week et 4L Trophy : quatre projets menés en équipe depuis mon entrée en BUT GEA. Le dernier est en pleine préparation, avec un départ prévu en février 2027.</p>
-          <a class="escale-content-link" data-section="competences">Découvrir cette escale →</a>
+          <div class="escale-kicker">Escale 03 · Projets</div>
+          <h3>Organiser et coordonner, comme à Rotterdam</h3>
+          <p>Premier port d'Europe, Rotterdam fait circuler des milliers de conteneurs sans perdre le fil. Dossier AFCB, Régate, GEYA Week et 4L Trophy : quatre projets d'équipe où il a fallu organiser, budgéter et coordonner.</p>
+          <a class="escale-content-link" data-section="competences">Faire escale →</a>
         </div>
       </div>
     </div>
-
     <div class="escale-content" data-content="esc4">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="assets/images/photo7_servier.jpg" alt="Nohlan en tenue de salle blanche chez Servier"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1686455746257-0210c23f7064?auto=format&fit=crop&w=1100&q=72" alt="Singapour" loading="lazy"><span class="ship-tag-mini">Singapour · SGSIN</span></div>
         <div class="escale-content-text">
-          <h3>Des Achats à la comptabilité</h3>
-          <p>Aujourd'hui apprenti comptable chez BPM Agri Centre, j'ai d'abord passé un mois au Service Achat de Servier Industries. Deux immersions, deux métiers de la gestion, et mon CV à jour.</p>
-          <a class="escale-content-link" data-section="professionnel">Découvrir cette escale →</a>
+          <div class="escale-kicker">Escale 04 · Expériences</div>
+          <h3>L'entreprise, plaque tournante, comme Singapour</h3>
+          <p>Singapour relie l'Asie au reste du monde. Mes expériences relient les deux métiers clés d'un acheteur : les achats chez Servier Industries, la comptabilité chez BPM Agri Centre.</p>
+          <a class="escale-content-link" data-section="professionnel">Faire escale →</a>
         </div>
       </div>
     </div>
-
     <div class="escale-content" data-content="esc5">
       <div class="escale-content-grid">
-        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1625077854313-735e4442a038?auto=format&fit=crop&w=1000&q=72" alt="Palmiers au coucher du soleil" loading="lazy"></div>
+        <div class="escale-content-img"><img src="https://images.unsplash.com/photo-1538428494232-9c0d8a3ab403?auto=format&fit=crop&w=1100&q=72" alt="Shanghai" loading="lazy"><span class="ship-tag-mini">Shanghai · CNSHA</span></div>
         <div class="escale-content-text">
-          <h3>Nouveaux horizons</h3>
-          <p>Le bilan à mi-parcours, mes objectifs pour ce BUT 2, mes premiers investissements pour l'avenir et le départ du 4L Trophy, en février 2027.</p>
-          <a class="escale-content-link" data-section="conclusion">Découvrir cette escale →</a>
+          <div class="escale-kicker">Escale 05 · Horizons</div>
+          <h3>Cap sur l'international : Shanghai et au-delà</h3>
+          <p>Premier port à conteneurs du monde, Shanghai symbolise mon objectif : devenir acheteur dans une entreprise internationale. Le bilan, mes objectifs, mes investissements et les places du commerce mondial.</p>
+          <a class="escale-content-link" data-section="conclusion">Faire escale →</a>
         </div>
       </div>
     </div>
   </div>
-</section>
-
-<section class="statement-split">
-  <div class="statement-text">
-    <div class="statement-words"><span>Rigueur</span><span>Négociation</span><span>Ambition</span></div>
-    <p>Trois exigences que j'emporte partout, en cours comme en entreprise.</p>
-  </div>
-  <figure class="statement-photo"><img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?auto=format&fit=crop&w=1400&q=72" alt="Dunes du désert au soleil couchant" loading="lazy"></figure>
 </section>
 
 </div>
@@ -193,22 +187,17 @@
      ============================================ -->
 <div class="spa-page" data-page="qui-suis-je">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1779442563698-11fad08a733e?auto=format&fit=crop&w=1920&q=72');">
-  <div class="container">
-    <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 01 · Embarquement</div>
-      <h1 class="page-title">
-        <span class="normal">Qui je suis</span>
-        Embarquement
-      </h1>
+<header class="port-header">
+  <div class="port-header-text">
+    <div class="container-half">
+      <div class="escale-number mono">Escale 01 · Profil · FRORL</div>
+      <h1 class="page-title"><span class="normal">Qui je suis</span>Port d'attache</h1>
       <p class="page-subtitle">Mes passions, mes valeurs et ma façon de travailler : ce qui me fait avancer, en cours comme en entreprise.</p>
-      <div class="page-header-meta">
-        <span>Escale 01</span>
-        <span>Lecture · 10 min</span>
-        <span>Orléans · France</span>
-      </div>
     </div>
   </div>
+  <figure class="port-header-photo" style="--bg:url('https://images.unsplash.com/photo-1628069223138-f7ced2f1e1c7?auto=format&fit=crop&w=1600&q=72')">
+    <figcaption class="ship-tag ship-tag-sm"><div class="ship-tag-row"><span>Escale illustrée</span><strong>Orléans · FRORL</strong></div><p>Mon point de départ : j'ai grandi et j'étudie dans le Loiret.</p></figcaption>
+  </figure>
 </header>
 
 <!-- À PROPOS -->
@@ -466,16 +455,15 @@
 </section>
 
 <!-- TRANSITION -->
-<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
-  <div class="stars" data-count="40"></div>
+<section class="next-port" style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine escale</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Cap sur l'itinéraire</h2>
+    <div class="eyebrow mono" style="justify-content: center;">Prochaine escale · 02 · Hambourg · DEHAM</div>
+    <h2 style="font-family: var(--font-display); color: var(--cream); margin-bottom: 1.5rem;">Direction la formation</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Maintenant que vous savez qui je suis, voyons le chemin qui m'a mené au BUT GEA, au parcours GEMA et à l'alternance.
     </p>
     <a href="#parcours" data-section="parcours" class="btn btn-primary">
-      Voir mon itinéraire
+      Voir ma formation
       <span class="btn-arrow">→</span>
     </a>
   </div>
@@ -489,22 +477,17 @@
      ============================================ -->
 <div class="spa-page" data-page="parcours">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1562955867-2dd0bbe7a35c?auto=format&fit=crop&w=1920&q=72');">
-  <div class="container">
-    <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 02 · Itinéraire</div>
-      <h1 class="page-title">
-        <span class="normal">D'Artenay au parcours GEMA</span>
-        Itinéraire
-      </h1>
+<header class="port-header">
+  <div class="port-header-text">
+    <div class="container-half">
+      <div class="escale-number mono">Escale 02 · Formation · DEHAM</div>
+      <h1 class="page-title"><span class="normal">D'Artenay au parcours GEMA</span>Formation</h1>
       <p class="page-subtitle">Du lycée Pothier au BUT GEA de l'IUT d'Orléans, aujourd'hui en deuxième année, parcours GEMA, et en alternance. Une trajectoire construite étape par étape.</p>
-      <div class="page-header-meta">
-        <span>Escale 02</span>
-        <span>Lecture · 8 min</span>
-        <span>Cap · gestion, management, entrepreneuriat</span>
-      </div>
     </div>
   </div>
+  <figure class="port-header-photo" style="--bg:url('https://images.unsplash.com/photo-1592517207964-dfdf8ad96016?auto=format&fit=crop&w=1600&q=72')">
+    <figcaption class="ship-tag ship-tag-sm"><div class="ship-tag-row"><span>Escale illustrée</span><strong>Hambourg · DEHAM</strong></div><p>Ville marchande de la Hanse, Hambourg a appris le commerce avec le monde : comme une école.</p></figcaption>
+  </figure>
 </header>
 
 <!-- INTRO PARCOURS -->
@@ -659,11 +642,10 @@
 </section>
 
 <!-- TRANSITION -->
-<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
-  <div class="stars" data-count="40"></div>
+<section class="next-port" style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine escale</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Direction les projets</h2>
+    <div class="eyebrow mono" style="justify-content: center;">Prochaine escale · 03 · Rotterdam · NLRTM</div>
+    <h2 style="font-family: var(--font-display); color: var(--cream); margin-bottom: 1.5rem;">Direction les projets</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Les projets qui m'ont fait grandir depuis mon entrée en BUT GEA, dont un raid solidaire en préparation.
     </p>
@@ -682,22 +664,17 @@
      ============================================ -->
 <div class="spa-page" data-page="competences">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1606242403192-c40d308b704d?auto=format&fit=crop&w=1920&q=72');">
-  <div class="container">
-    <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 03 · Projets</div>
-      <h1 class="page-title">
-        <span class="normal">Quatre projets, quatre aventures</span>
-        Projets
-      </h1>
-      <p class="page-subtitle">Quatre projets menés depuis mon entrée en BUT GEA : un dossier de management, la Régate, la GEYA Week et le 4L Trophy, actuellement en préparation. Chacun m'a appris quelque chose de différent.</p>
-      <div class="page-header-meta">
-        <span>Escale 03</span>
-        <span>Lecture · 15 min</span>
-        <span>4 projets</span>
-      </div>
+<header class="port-header">
+  <div class="port-header-text">
+    <div class="container-half">
+      <div class="escale-number mono">Escale 03 · Projets · NLRTM</div>
+      <h1 class="page-title"><span class="normal">Quatre projets d'équipe</span>Projets</h1>
+      <p class="page-subtitle">Dossier AFCB, Régate, GEYA Week et 4L Trophy : organiser, budgéter, coordonner.</p>
     </div>
   </div>
+  <figure class="port-header-photo" style="--bg:url('https://images.unsplash.com/photo-1725100610073-1afdbbd89430?auto=format&fit=crop&w=1600&q=72')">
+    <figcaption class="ship-tag ship-tag-sm"><div class="ship-tag-row"><span>Escale illustrée</span><strong>Rotterdam · NLRTM</strong></div><p>Premier port d'Europe : des milliers de flux à organiser sans perdre le fil.</p></figcaption>
+  </figure>
 </header>
 
 <!-- INTRO COMPÉTENCES -->
@@ -1101,11 +1078,10 @@
 </section>
 
 <!-- TRANSITION -->
-<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
-  <div class="stars" data-count="40"></div>
+<section class="next-port" style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Prochaine escale</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Escales en entreprise</h2>
+    <div class="eyebrow mono" style="justify-content: center;">Prochaine escale · 04 · Singapour · SGSIN</div>
+    <h2 style="font-family: var(--font-display); color: var(--cream); margin-bottom: 1.5rem;">Direction l'entreprise</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Mon alternance chez BPM Agri Centre, mon CV et mon stage chez Servier Industries.
     </p>
@@ -1124,22 +1100,17 @@
      ============================================ -->
 <div class="spa-page" data-page="professionnel">
 
-<header class="page-header has-photo" style="--bg: url('https://images.unsplash.com/photo-1534460272291-71003f70f670?auto=format&fit=crop&w=1920&q=72');">
-  <div class="container">
-    <div class="page-header-content fade-in visible">
-      <div class="escale-number">Escale 04 · Escales pro</div>
-      <h1 class="page-title">
-        <span class="normal">De Servier à BPM Agri Centre</span>
-        Escales pro
-      </h1>
-      <p class="page-subtitle">De mon stage au Service Achat de Servier Industries à mon alternance d'apprenti comptable chez BPM Agri Centre : deux immersions, deux métiers de la gestion.</p>
-      <div class="page-header-meta">
-        <span>Escale 04</span>
-        <span>Lecture · 15 min</span>
-        <span>BPM Agri Centre · Servier Industries</span>
-      </div>
+<header class="port-header">
+  <div class="port-header-text">
+    <div class="container-half">
+      <div class="escale-number mono">Escale 04 · Expériences · SGSIN</div>
+      <h1 class="page-title"><span class="normal">Des achats à la comptabilité</span>Expériences</h1>
+      <p class="page-subtitle">Servier Industries, BPM Agri Centre et mon CV : les deux métiers qui forment le socle d'un acheteur.</p>
     </div>
   </div>
+  <figure class="port-header-photo" style="--bg:url('https://images.unsplash.com/photo-1686455746257-0210c23f7064?auto=format&fit=crop&w=1600&q=72')">
+    <figcaption class="ship-tag ship-tag-sm"><div class="ship-tag-row"><span>Escale illustrée</span><strong>Singapour · SGSIN</strong></div><p>Plaque tournante entre l'Asie et le monde, comme l'entreprise entre fournisseurs et clients.</p></figcaption>
+  </figure>
 </header>
 
 <!-- ALTERNANCE BPM AGRI CENTRE -->
@@ -1309,7 +1280,6 @@
 <!-- STAGE SERVIER -->
 <section class="section stage-section">
   <div class="container">
-    <div class="stars" data-count="40"></div>
     <div class="section-header fade-in">
       <div class="eyebrow" style="color: var(--gold);"><span class="eyebrow-line" style="background: var(--gold);"></span>Focus stage</div>
       <h2 class="section-title" style="color: var(--cream);">Mon stage chez Servier Industries</h2>
@@ -1510,16 +1480,15 @@
 </section>
 
 <!-- TRANSITION -->
-<section style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
-  <div class="stars" data-count="40"></div>
+<section class="next-port" style="background: var(--navy-deep); color: var(--cream); padding: 5rem 0; text-align: center; position: relative; overflow: hidden;">
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="eyebrow" style="justify-content: center;">Dernière escale</div>
-    <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); margin-bottom: 1.5rem;">Nouveaux horizons</h2>
+    <div class="eyebrow mono" style="justify-content: center;">Dernière escale · 05 · Shanghai · CNSHA</div>
+    <h2 style="font-family: var(--font-display); color: var(--cream); margin-bottom: 1.5rem;">Cap sur l'international</h2>
     <p style="color: rgba(245, 240, 230, 0.7); max-width: 600px; margin: 0 auto 2.5rem;">
       Le bilan à mi-parcours, mes objectifs, mes premiers investissements et la suite.
     </p>
     <a href="#conclusion" data-section="conclusion" class="btn btn-primary">
-      Voir les horizons
+      Voir la dernière escale
       <span class="btn-arrow">→</span>
     </a>
   </div>
@@ -1534,23 +1503,18 @@
 <div class="spa-page" data-page="conclusion">
 
 <!-- HERO CONCLUSION -->
-<section class="conclusion-hero has-photo" style="--bg: url('https://images.unsplash.com/photo-1625077854313-735e4442a038?auto=format&fit=crop&w=1920&q=72');">
-  <div class="stars" data-count="80"></div>
-  <div class="container">
-    <div class="conclusion-content fade-in visible">
-      <div class="escale-number">Escale 05 · Horizons</div>
-      <h1 class="conclusion-title">
-        Nouveaux<br><span class="accent">horizons.</span>
-      </h1>
-      <p class="conclusion-quote">
-        « Ce voyage ne représente pas une arrivée, mais le début d'une autre aventure. »
-      </p>
-      <p style="color: rgba(245, 240, 230, 0.78); line-height: 1.75; max-width: 600px; margin: 0 auto;">
-        Une première année de BUT GEA, un stage aux Achats, une alternance en comptabilité, un raid solidaire en préparation et mes premiers investissements. Voici le bilan à mi-parcours, et le cap que je me fixe.
-      </p>
+<header class="port-header port-header-final">
+  <div class="port-header-text">
+    <div class="container-half">
+      <div class="escale-number mono">Escale 05 · Horizons · CNSHA</div>
+      <h1 class="page-title"><span class="normal">Cap sur l'international</span>Horizons</h1>
+      <p class="page-subtitle">Une première année de BUT GEA, un stage aux Achats, une alternance en comptabilité, un raid solidaire en préparation et mes premiers investissements. Voici le bilan à mi-parcours, et le cap que je me fixe : devenir acheteur dans une entreprise internationale.</p>
     </div>
   </div>
-</section>
+  <figure class="port-header-photo" style="--bg:url('https://images.unsplash.com/photo-1538428494232-9c0d8a3ab403?auto=format&fit=crop&w=1600&q=72')">
+    <figcaption class="ship-tag ship-tag-sm"><div class="ship-tag-row"><span>Escale illustrée</span><strong>Shanghai · CNSHA</strong></div><p>Premier port à conteneurs du monde : le symbole de l'objectif.</p></figcaption>
+  </figure>
+</header>
 
 <!-- BILAN -->
 <section class="section">
@@ -1589,7 +1553,7 @@
   </div>
 </section>
 
-<!-- EN VOL : BUT 2 -->
+<!-- EN COURS : BUT 2 -->
 <section class="next-flight-section">
   <div class="container">
     <div class="section-header fade-in" style="text-align: center;">
@@ -1613,7 +1577,7 @@
           Depuis la rentrée 2026, j'alterne entre l'IUT d'Orléans et <strong style="color: var(--gold);">BPM Agri Centre</strong>, où je suis apprenti comptable. En parallèle, je prépare avec mon équipe le départ du <strong style="color: var(--gold);">4L Trophy, en février 2027</strong>.
         </p>
         <p style="margin-top: 1rem;">
-          Ce que j'apporte : de l'énergie, le sens du contact, de l'adaptabilité et l'envie d'apprendre vite. Mon cap : le commerce, le management et, à terme, l'entrepreneuriat. Projet précis après le BUT : <span class="todo">à compléter</span>
+          Ce que j'apporte : de l'énergie, le sens du contact, de l'adaptabilité et l'envie d'apprendre vite. Mon cap : <strong style="color: var(--gold);">devenir acheteur dans une entreprise internationale</strong>. Étape visée après le BUT (poursuite d'études, alternance aux achats…) : <span class="todo">à compléter</span>
         </p>
       </div>
     </div>
@@ -1646,12 +1610,32 @@
   </div>
 </section>
 
-<!-- ANIMATION DÉCOLLAGE & CONCLUSION FINALE -->
+
+<!-- PLACES DU COMMERCE MONDIAL -->
+<section class="section hubs" id="monde">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Les places du commerce mondial</div>
+      <h2 class="section-title">Les villes où se jouent les achats internationaux.</h2>
+      <p class="section-lead">Un acheteur international travaille avec des fournisseurs sur tous les continents. Voici les grands carrefours que je veux apprendre à connaître, et pourquoi ils comptent pour un acheteur.</p>
+    </div>
+    <div class="hub-grid">
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1538428494232-9c0d8a3ab403?auto=format&fit=crop&w=800&q=72" alt="Shanghai" loading="lazy"><span class="mono">CNSHA</span></div><div class="hub-body"><div class="hub-country">Chine</div><h3>Shanghai</h3><p class="hub-fact">Premier port à conteneurs du monde.</p><p>Le cœur du sourcing industriel : textile, électronique, emballages.</p></div></article>
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1686455746257-0210c23f7064?auto=format&fit=crop&w=800&q=72" alt="Singapour" loading="lazy"><span class="mono">SGSIN</span></div><div class="hub-body"><div class="hub-country">Asie du Sud-Est</div><h3>Singapour</h3><p class="hub-fact">Deuxième port à conteneurs du monde.</p><p>Plaque tournante entre l'Asie, l'Europe et l'Océanie.</p></div></article>
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1725100610073-1afdbbd89430?auto=format&fit=crop&w=800&q=72" alt="Rotterdam" loading="lazy"><span class="mono">NLRTM</span></div><div class="hub-body"><div class="hub-country">Pays-Bas</div><h3>Rotterdam</h3><p class="hub-fact">Premier port d'Europe.</p><p>La grande porte d'entrée des marchandises importées en Europe.</p></div></article>
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=72" alt="Dubaï" loading="lazy"><span class="mono">AEJEA</span></div><div class="hub-body"><div class="hub-country">Émirats arabes unis</div><h3>Dubaï</h3><p class="hub-fact">Jebel Ali, premier port du Moyen-Orient.</p><p>Un carrefour entre l'Europe, l'Afrique et l'Asie, avec de grandes zones franches.</p></div></article>
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1592517207964-dfdf8ad96016?auto=format&fit=crop&w=800&q=72" alt="Hambourg" loading="lazy"><span class="mono">DEHAM</span></div><div class="hub-body"><div class="hub-country">Allemagne</div><h3>Hambourg</h3><p class="hub-fact">L'un des premiers ports d'Europe.</p><p>Accès direct à l'industrie allemande et à l'Europe du Nord.</p></div></article>
+      <article class="hub fade-in"><div class="hub-img"><img src="https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d?auto=format&fit=crop&w=800&q=72" alt="New York" loading="lazy"><span class="mono">USNYC</span></div><div class="hub-body"><div class="hub-country">États-Unis</div><h3>New York</h3><p class="hub-fact">Premier port de la côte Est américaine.</p><p>Le marché nord-américain et les grands sièges internationaux.</p></div></article>
+    </div>
+    <p class="hub-note mono">Codes : identifiants internationaux des ports (UN/LOCODE).</p>
+  </div>
+</section>
+
 <!-- INVESTIR POUR L'AVENIR -->
 <section class="section invest-section">
   <div class="container invest-grid">
     <figure class="invest-image fade-in">
-      <img src="https://images.unsplash.com/photo-1705334208035-b35f90b41c49?auto=format&fit=crop&w=1200&q=72" alt="Journal économique et café en terrasse" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d?auto=format&fit=crop&w=1200&q=72" alt="La Bourse de New York, Wall Street" loading="lazy">
     </figure>
     <div class="invest-text fade-in delay-1">
       <div class="eyebrow"><span class="eyebrow-line"></span>Finances personnelles</div>
@@ -1675,14 +1659,13 @@
 </section>
 
 <section class="conclusion-final">
-  <div class="stars" data-count="60"></div>
   <div class="container">
     <div class="conclusion-final-content fade-in">
-      <div class="eyebrow" style="justify-content: center;">Fin du voyage, pour l'instant</div>
-      <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: clamp(2rem, 4vw, 2.8rem); margin: 1rem 0;">Merci d'avoir embarqué avec moi.</h2>
+      <div class="eyebrow" style="justify-content: center;">Fin de l'itinéraire, pour l'instant</div>
+      <h2 style="font-family: var(--font-display); font-style: italic; color: var(--cream); font-size: clamp(2rem, 4vw, 2.8rem); margin: 1rem 0;">Merci d'avoir suivi l'itinéraire.</h2>
 
       <p class="conclusion-final-quote">
-        « Si ce portfolio vous a donné un aperçu sincère de qui je suis, de ce que j'ai fait et de ce que je construis, alors le pari est gagné. La suite s'écrit maintenant, entre l'IUT, l'entreprise et les routes du Maroc. »
+        « Si ce portfolio vous a donné un aperçu sincère de qui je suis, de ce que j'ai fait et de ce que je construis, alors le pari est gagné. La suite s'écrit maintenant, entre l'IUT, l'entreprise et les routes du Maroc, avec un cap : les achats internationaux. »
       </p>
 
       <div class="signature-line"></div>
@@ -1721,7 +1704,7 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom">
-      <span>© 2026 Nohlan Busson · Portfolio BUT GEA, parcours GEMA · Version de travail · Photos d'ambiance : Unsplash</span>
+      <span>© 2026 Nohlan Busson · Portfolio BUT GEA, parcours GEMA · Version de travail · Photos des villes : Unsplash</span>
     </div>
   </div>
 </footer>
@@ -1735,21 +1718,21 @@
       <span class="dot-inner"></span>
       <span class="dot-label">Accueil</span>
     </button>
-    <button class="progress-dot" data-section="qui-suis-je" aria-label="Embarquement">
+    <button class="progress-dot" data-section="qui-suis-je" aria-label="Profil">
       <span class="dot-inner"></span>
-      <span class="dot-label">Embarquement</span>
+      <span class="dot-label">Profil</span>
     </button>
-    <button class="progress-dot" data-section="parcours" aria-label="Itinéraire">
+    <button class="progress-dot" data-section="parcours" aria-label="Formation">
       <span class="dot-inner"></span>
-      <span class="dot-label">Itinéraire</span>
+      <span class="dot-label">Formation</span>
     </button>
     <button class="progress-dot" data-section="competences" aria-label="Projets">
       <span class="dot-inner"></span>
       <span class="dot-label">Projets</span>
     </button>
-    <button class="progress-dot" data-section="professionnel" aria-label="Escales pro">
+    <button class="progress-dot" data-section="professionnel" aria-label="Expériences">
       <span class="dot-inner"></span>
-      <span class="dot-label">Escales pro</span>
+      <span class="dot-label">Expériences</span>
     </button>
     <button class="progress-dot" data-section="conclusion" aria-label="Horizons">
       <span class="dot-inner"></span>
@@ -1767,11 +1750,11 @@
 
 <div class="page-transition" id="pageTransition">
   <div class="transition-content">
-    <div class="transition-plane transition-sun" aria-hidden="true"></div>
-    <div class="transition-label">Embarquement…</div>
+    <div class="transition-plane transition-crate" aria-hidden="true"></div>
+    <div class="transition-label">Prochaine escale…</div>
   </div>
 </div>
 
-<script src="main.js?v=7"></script>
+<script src="main.js?v=8"></script>
 </body>
 </html>
